@@ -1,0 +1,176 @@
+{
+ "all": {
+  "P1_no_correctness": [
+   29,
+   32
+  ],
+  "P2_server_only": [
+   15,
+   32
+  ],
+  "P2_server_only_uxclaim": [
+   2,
+   32
+  ],
+  "P4_cache_state_unstated": [
+   18,
+   32
+  ],
+  "P5_no_cold_warm": [
+   24,
+   32
+  ],
+  "P6_local_or_unspecified": [
+   21,
+   32
+  ],
+  "P6_local": [
+   7,
+   32
+  ],
+  "P6_unspecified": [
+   14,
+   32
+  ],
+  "P6_throttled": [
+   6,
+   32
+  ],
+  "P6_remote": [
+   5,
+   32
+  ],
+  "no_repetitions": [
+   13,
+   32
+  ],
+  "no_dispersion": [
+   16,
+   32
+  ],
+  "none_of_P1_P4_P5_P6_avoided": [
+   18,
+   32
+  ]
+ },
+ "rendering": {
+  "P1_no_correctness": [
+   11,
+   12
+  ],
+  "P2_server_only": [
+   1,
+   12
+  ],
+  "P2_server_only_uxclaim": [
+   0,
+   12
+  ],
+  "P4_cache_state_unstated": [
+   9,
+   12
+  ],
+  "P5_no_cold_warm": [
+   11,
+   12
+  ],
+  "P6_local_or_unspecified": [
+   5,
+   12
+  ],
+  "P6_local": [
+   1,
+   12
+  ],
+  "P6_unspecified": [
+   4,
+   12
+  ],
+  "P6_throttled": [
+   4,
+   12
+  ],
+  "P6_remote": [
+   3,
+   12
+  ],
+  "no_repetitions": [
+   4,
+   12
+  ],
+  "no_dispersion": [
+   7,
+   12
+  ],
+  "none_of_P1_P4_P5_P6_avoided": [
+   7,
+   12
+  ]
+ },
+ "caching": {
+  "P1_no_correctness": [
+   18,
+   20
+  ],
+  "P2_server_only": [
+   14,
+   20
+  ],
+  "P2_server_only_uxclaim": [
+   2,
+   20
+  ],
+  "P4_cache_state_unstated": [
+   9,
+   20
+  ],
+  "P5_no_cold_warm": [
+   13,
+   20
+  ],
+  "P6_local_or_unspecified": [
+   16,
+   20
+  ],
+  "P6_local": [
+   6,
+   20
+  ],
+  "P6_unspecified": [
+   10,
+   20
+  ],
+  "P6_throttled": [
+   2,
+   20
+  ],
+  "P6_remote": [
+   2,
+   20
+  ],
+  "no_repetitions": [
+   9,
+   20
+  ],
+  "no_dispersion": [
+   9,
+   20
+  ],
+  "none_of_P1_P4_P5_P6_avoided": [
+   11,
+   20
+  ],
+  "P3_hit_rate": [
+   8,
+   20
+  ],
+  "P3_hit_no_work": [
+   3,
+   20
+  ],
+  "P3_no_work": [
+   13,
+   20
+  ]
+ }
+}

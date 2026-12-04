@@ -1,0 +1,170 @@
+{
+ "10": {
+  "title": "Server-Side Rendering (SSR) vs Client-Side Rendering (CSR) in React/Next.js: A Comparative Study on Performance, SEO, and Developer Experience",
+  "doi": "10.55041/ijsrem61203",
+  "cands": []
+ },
+ "20": {
+  "title": "Performance Optimization Strategies for Large-Scale Web Applications Using Next.Js",
+  "doi": "10.1109/access.2025.3647563",
+  "cands": [
+   [
+    "unpaywall",
+    "https://doi.org/10.1109/access.2025.3647563"
+   ],
+   [
+    "s2",
+    "https://doi.org/10.1109/access.2025.3647563"
+   ]
+  ]
+ },
+ "31": {
+  "title": "Rendering Performance Analysis of Astro JS, Next JS, Nuxt JS, and SvelteKit Frameworks Using Google Lighthouse, PageSpeed Insight, and JMeter",
+  "doi": "10.26740/jeisbi.v6i1.64283",
+  "cands": [
+   [
+    "unpaywall",
+    "https://ejournal.unesa.ac.id/index.php/JEISBI/article/download/64283/49659"
+   ],
+   [
+    "unpaywall",
+    "https://ejournal.unesa.ac.id/index.php/JEISBI/article/download/64283/49659"
+   ],
+   [
+    "unpaywall",
+    "https://ejournal.unesa.ac.id/index.php/JEISBI/article/view/64283"
+   ],
+   [
+    "s2",
+    "https://ejournal.unesa.ac.id/index.php/JEISBI/article/download/64283/49659"
+   ]
+  ]
+ },
+ "77": {
+  "title": "Limited Timing Benefit From Contextual Rendering Selection Beyond Strong Fixed Baselines: A Controlled Browser Study",
+  "doi": "10.1002/spe.70126",
+  "cands": []
+ },
+ "100": {
+  "title": "Enabling Progressive Server-Side Rendering for Traditional Web Template Engines with Java Virtual Threads",
+  "doi": "10.3390/software4030020",
+  "cands": [
+   [
+    "unpaywall",
+    "https://www.mdpi.com/2674-113X/4/3/20/pdf"
+   ],
+   [
+    "unpaywall",
+    "https://www.mdpi.com/2674-113X/4/3/20/pdf"
+   ],
+   [
+    "s2",
+    "https://www.mdpi.com/2674-113X/4/3/20/pdf"
+   ]
+  ]
+ },
+ "172": {
+  "title": "Redis Cache Optimization for Payment Gateways in the Cloud",
+  "doi": "10.63282/3050-9246.ijetcsit-v4i2p104",
+  "cands": [
+   [
+    "unpaywall",
+    "https://ijetcsit.org/index.php/ijetcsit/article/download/95/73"
+   ],
+   [
+    "unpaywall",
+    "https://ijetcsit.org/index.php/ijetcsit/article/download/95/73"
+   ],
+   [
+    "s2",
+    "https://ijetcsit.org/index.php/ijetcsit/article/download/95/73"
+   ]
+  ]
+ },
+ "186": {
+  "title": "Optimizing Backend Service Performance Through Multi-Level Caching and Database Query Optimization",
+  "doi": "",
+  "cands": [
+   [
+    "s2-err",
+    "HTTP Error 429: "
+   ]
+  ]
+ },
+ "195": {
+  "title": "A Behavior-Aware Caching Architecture for Web Applications Using Static, Dynamic, and Burst Segmentation",
+  "doi": "10.3390/fi17090429",
+  "cands": [
+   [
+    "unpaywall",
+    "https://www.mdpi.com/1999-5903/17/9/429/pdf?version=1758359751"
+   ],
+   [
+    "unpaywall",
+    "https://www.mdpi.com/1999-5903/17/9/429/pdf?version=1758359751"
+   ],
+   [
+    "unpaywall",
+    "https://repositorio.unab.cl/handle/ria/70422"
+   ],
+   [
+    "s2",
+    "https://www.mdpi.com/1999-5903/17/9/429/pdf?version=1758359751"
+   ]
+  ]
+ },
+ "209": {
+  "title": "Improving E-commerce Web Performance through Lazy Loading and Client-Side Caching",
+  "doi": "10.55041/ijsrem53922",
+  "cands": [
+   [
+    "unpaywall",
+    "https://ijsrem.com/download/improving-e-commerce-web-performance-through-lazy-loading-and-client-side-caching/?wpdmdl=60851&refresh=6915f721f33101763047201"
+   ],
+   [
+    "unpaywall",
+    "https://ijsrem.com/download/improving-e-commerce-web-performance-through-lazy-loading-and-client-side-caching/?wpdmdl=60851&refresh=6915f721f33101763047201"
+   ],
+   [
+    "s2",
+    "https://ijsrem.com/download/improving-e-commerce-web-performance-through-lazy-loading-and-client-side-caching/?wpdmdl=60851&refresh=6915f721f33101763047201"
+   ]
+  ]
+ },
+ "214": {
+  "title": "Application-Level Caching Approach Based on Enhanced Aging Factor and Pearson Correlation Coefficient",
+  "doi": "10.62527/joiv.8.1.2143",
+  "cands": [
+   [
+    "unpaywall",
+    "https://joiv.org/index.php/joiv/article/download/2143/844"
+   ],
+   [
+    "unpaywall",
+    "https://joiv.org/index.php/joiv/article/download/2143/844"
+   ],
+   [
+    "s2",
+    "https://joiv.org/index.php/joiv/article/download/2143/844"
+   ]
+  ]
+ },
+ "261": {
+  "title": "Comparative Performance Analysis of Web Caching and Load Balancing in Web-Based E-Learning Platforms",
+  "doi": "10.59562/jessi.v7i1.2602",
+  "cands": [
+   [
+    "unpaywall",
+    "https://journal.unm.ac.id/index.php/JESSI/article/download/11148/6992"
+   ],
+   [
+    "unpaywall",
+    "https://journal.unm.ac.id/index.php/JESSI/article/download/11148/6992"
+   ],
+   [
+    "s2",
+    "https://journal.unm.ac.id/index.php/JESSI/article/download/11148/6992"
+   ]
+  ]
+ }
+}

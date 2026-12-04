@@ -1,0 +1,426 @@
+
+[10] correctness=N
+   … ents, literature review, and analysis of real-world case studies, we demonstrate that SSR consistently outperforms CSR for content-heavy, SEO-critical applications, while C
+   … e of Next.js surveys (2022, 2023) collected data from tens of thousands of developers and consistently found that hybrid rendering (combining SSR and SSG) was preferred by 
+   … ering (SSR): Pages that export getServerSideProps generate HTML on each request, ensuring fresh data for every visit. • Static Site Generation (SSG): Pages that expo
+   … the background at specified intervals, combining the performance benefits of SSG with the freshness of SSR. Next.js 13 introduced the App Router with React Server Compon
+
+[10] cold_warm=N
+   … ach enabled richer, more interactive user interfaces but introduced challenges related to initial load time and search engine discoverability. Next.js, introduced by Vercel
+
+[10] cache_state=N
+   … R deployments. When Next.js SSR responses were cached at the CDN layer (using stale-while-revalidate headers), effective TTFB dropped to 62ms—nearly matching CSR performa
+   … shness limitation by allowing pages to be regenerated in the background after a specified revalidation period. A page with revalidate: 60 will serve the cached static versi
+   … es to be regenerated in the background after a specified revalidation period. A page with revalidate: 60 will serve the cached static version immediately but trigger a ba
+   … t visitor receives updated content. Our tests with a product catalog using ISR (60-second revalidation) demonstrated: CDN-level TTFB of 28ms for cached pages, content lag o
+
+[10] dispersion=N
+   … ated audits for performance, SEO, and best practices, run 5 times per page to account for variance. • WebPageTest: Real-browser testing from multiple geographic locatio
+
+[16] correctness=N
+   … rm Vue and React as solid choices for web development projects. In summary, Vue and React consistently emerge as strong performers across various performance metrics, inclu
+
+[17] correctness=N
+   … determining the quality of a website, including access speed, easy-to-read content, and a consistent layout or design [3]. Website complexity poses challenges for develop
+
+[17] cold_warm=N
+   … eficial for SEO but has an impact on server performance [12], while CSR may slow down the initial load time but enables faster subsequent page loads without straining the s
+   … tilization of JavaScript to showcase content on the web browser. Subsequently, during the initial load, only the essential HTML document, which contains JavaScript files, i
+   … eters, but CSR is the fastest on the DOM Content Loaded, Load, and Finish parameters. The initial loading of the home page using the CSR technique is comparatively slower t
+
+[17] work_count=N
+   … h. Table 1. Measurement Variables [15] No Measurement variables Description 1 Request The number of requests on the rendered page 2 Resource The amount of data on the rendered pa
+   …  above show differences in the performance of each rendering method. When considering the number of requests and resources, SSR, CSR, and SSG exhibit similar figures. However, wh
+   … om those of Server- Side Rendering (SSR) and Static Site Generation (SSG) in terms of the number of requests, source size, and page rendering time. It is important to note that t
+
+[17] repetitions=N
+   … ase will not be reflected on the web page or server until the build and deploy process is repeated. Figure 6. SSG Stages from Browser Perspective The getStaticProps or 
+
+[20] correctness=N
+   … .com) 2, (Senior Member, IEEE) ABSTRACT This paper presents an in-depth investigation and validation of performance optimization strategies for large-scale web-native app
+   … pers and architects lack unified guide- lines for Next.js applications that must maintain consistent performance under rapidly fluctuating user loads. To fill this gap, t
+   … le Lighthouse, WebPageTest, and the Chrome DevTools Performance Panel, provide analytical validation of the implemented strategies by cal- culating Web Vitals metrics, in
+   … layout shift (CLS) [9]. The application of architecturally coherent caching models (e.g., stale-while-revalidate (SWR), ISR variants, and CDN- level caches) reduces 
+
+[20] cold_warm=N
+   … orts better indexing by search engines due to the availability of full HTML markup on the first load. − ISR. This is employed for cached pages that require periodic updat
+
+[20] cache_state=N
+   …  (CLS) [9]. The application of architecturally coherent caching models (e.g., stale-while-revalidate (SWR), ISR variants, and CDN- level caches) reduces server load and d
+   … primary backend [24]. In Next.js, caching can be multilayered, ranging from built-in HTTP cache-control headers to edge caches and ISR caches regenerated according to define
+   … HTTP cache-control headers to edge caches and ISR caches regenerated according to defined revalidation policies. This provides the basis for dynamic content delivery with m
+   … ting static pages while regenerating pages asynchronously at clearly defined inter- vals (revalidate) or upon data changes, thereby providing the speed of static pages wi
+
+[20] work_count=N
+   … s agent demonstrates how AI can enhance the performance of web applications by optimizing network requests and lever- aging intelligent caching. F. LOAD GENERATION AND MEASUREM
+
+[56] correctness=N
+   … mplementations; applying them to other deployments requires new measurements and external validation of the framework. Keywords—Web performance; load testing; architectur
+   … work are: 1) a comparison protocol based on equivalent features, a shared backend, and an identical database snapshot; 2) a joint characterization of initial-load performance
+   … ed environment; transferring them to other systems requires new measurements and external validation. III. EXPERIMENTAL METHODOLOGY A. Study Design and Variables A quanti
+   … g recurring patterns. Systematic repetition strengthened the evaluation by distinguishing consistent behavior from run- specific fluctuations. The experimental unit was o
+
+[56] cold_warm=N
+   … ion remained constant. Alternating the AB/BA execution order reduced the possibility that warm-up, cache, or thermal effects would systematically favor the same tre
+   …  used. TABLE II. DIMENSIONS AND MEASUREMENTS Dimension Decision indicator Unit Instrument Initial load FCP; LCP; SI; TBT ms Lighthouse Concurrent-load behavior Transaction 
+   … ecuted each application in a browser and therefore captured client-side processing during initial loading. In contrast, k6 replayed the defined HTTP flow without executing 
+   … uring the Lighthouse evaluation interval. These metrics describe complementary aspects of initial loading and are reported in milliseconds, as shown in Table II. In the con
+
+[56] cache_state=N
+   … entation configurations used in the experiment. No campaign-specific application caching, revalidation, or incremental-regeneration rules were configured in Spring Boot, An
+   … d serving conditions, Angular’s serve server returned ETag validators without an explicit Cache-Control directive, whereas next start returned the SSR document with private,
+   … e-Control directive, whereas next start returned the SSR document with private, no-cache, no-store, and its versioned static assets with public, max-age=31536000, immut
+   … R document with private, no-cache, no-store, and its versioned static assets with public, max-age=31536000, immutable. The Spring Boot API returned no-cache, no-store.
+
+[62] correctness=N
+   … ough the utilization of data gathered from the Google Lighthouse tool. In order to ensure consistency and accuracy, caching of data in the browser was disabled for each of
+   …  tree Name: Rendering an application with a large number of elements in the DOM tree Aim: Verifying how a large number of elements in the DOM affects the rendering speed
+   … me: Rendering an application which loads large numbers of images of significant size Aim: Verifying how loading and displaying a large number of photos of significant si
+   … ata, then processing, sorting and displaying it on the screen in the form of a graph Aim: Verifying how downloading and processing large amounts of external data affects
+
+[62] network=unspecified
+   … b browser: Google Chrome 109.0.5414.75,  OS: MacOS Monterey 13.1,  CPU: Intel Core i5 1.4GHz quad-core,  RAM: 16GB 2133 MHz LPDDR3,  GPU: Intel Iris Plus Grap
+
+[66] correctness=N
+   … ata that cannot be captured in a laboratory testing environment, this study substitutes a validated laboratory proxy for interactivity, detailed in Section 2.1. CWV metr
+   … tals, which then included FID, and notes that INP is being considered as FID's successor, consistent with using TBT as the available laboratory-testable interactivity ind
+   … 6 measurements Production build output JS total (KB), CSS total (KB), combined total (KB) Verified from build logs RT = response time. INP field data unavailable due to
+   … ive rendering performance. All 720 Tier 1 runs produced LCP < 8.0 s, confirming 100% data integrity. The exclusion criterion was used only to define the Tier 1 warm-run 
+
+[76] cold_warm=N
+   …  load library to modify the virtual DOM, before the page can load. This can leads to slow first loading time. This paper research performance improvement when using ISR (
+   …  load library to modify the virtual DOM, before the page can load. This can leads to slow first loading time. This problem created the needs of faster way to load web app
+   … uite large in FCP and FMP, but we can see performance decrease in LCP. The improvement in initial load time is quite large. 4. Conclusion Test result concluded that there’s
+
+[100] cold_warm=N
+   … s implementations. For both the Apache Bench and JMeter tests, we simulate a 1000-request warm up period for each route with a concurrent user load of 32 users. The
+   … a 1000-request warm up period for each route with a concurrent user load of 32 users. The warm up period is followed by the actual test period, during which we simu
+
+[100] network=unspecified
+   … face such limitations, as they can leverage any available API within the host programming lan- guage. This flexibility extends beyond the standard library to inclu
+   …  face no such limitations, leveraging all constructions available in the host programming lan- guage. However, the unexpected intertwining of asynchronous handlers
+
+[100] work_count=N
+   … Optimization (SEO). Nevertheless, SSR can increase server load and reduce throughput (the number of requests the server can handle per second (RPS)) since each request requires a
+   … es, thus promoting better scalability. By leveraging asynchronous I/O operations, such as database queries and API calls, servers can avoid blocking threads while waiting for d
+   … ern low-thread architectures, the server uses a small number of threads to handle a large number of requests. Low-thread servers, also known as event- driven [3], offer a signifi
+   … ng, the thread remains occupied throughout the request—even during I/O operations such as database queries or external API calls—which can lead to performance bottlenecks under
+
+[108] correctness=N
+   … cript, AJAX, and API-driven data retrieval. The results were that SPAs can provide a more consistent and smoother user experience (less page reload and quick transitions)
+   … he time taken for the first byte of data to reach the user is called TTFB. Jamstack has a consistently low TTFB of 0.468 seconds, a direct benefit of serving static content
+   …  Backend Data Fetching Performance The performance of the monolithic architecture remains consistently stable, showing minimal change with metrics such as First Contentful 
+   …  and Largest Contentful Paint (LCP) as the number of cities is decreased. The FCP and LCP consistently measure around 9 seconds, while the TTI and SI stay steady at approxi
+
+[108] cold_warm=N
+   … sed on architectural characteristics. The monolithic architecture often suffers from slow initial load times, as it is heavily dependent on server-side processing, regardle
+   … performance score of 65%, compared to the monolithic site's 55%. This reflects the faster initial load times and more efficient delivery (see Figure 7). 4.2.2 Structure (%)
+   … orm some server-side optimizations and finishes the entire page load a little faster. The initial load is fast for the Jamstack site, but this time around it takes a longer
+   … he JAMstack architecture shows a high degree of responsiveness to changes in data volume. Initial load metrics such as FCP and TTI, are consistently fast and low (around 0.
+
+[108] repetitions=N
+   … um Initial Server Response Time recorded in our analysis is just 0.289 s, which is almost 20 times faster than the monolithic process. This is mainly due to Jamstack’s 
+
+[116] correctness=N
+   … anual analysis of the code structure, modularization mode and development complexity. For consistency, the tests were performed under the same conditions: the same browser
+   …  all pages, and dynamic rendering ensures that search engines can access the page content correctly. This approach allows a Lighthouse SEO (Figure 7) score of 100 despit
+   … ct score of 100%, indicating rigorous adherence to accessibility standards, including the correct use of semantic HTML elements and the avoidance of practices that can
+   … asynchronous loading of interactive components may require special measures to maintain a consistent experience for users with assistive technologies. F. Best practices F
+
+[116] cold_warm=N
+   … perience, with fast updates of state- based components. Interactivity is natural, but the initial load time is affected by the amount of JavaScript delivered to the client.
+   … at React has a higher cost in terms of JavaScript bundle size, which negatively im- pacts initial load times and thus the user experience on mobile devices or low- bandwidt
+
+[116] network=unspecified
+   … Eleventy technologies by developing a web application for analyzing Loto 6/49 and Joker draws. The application in- cludes displaying results, statistics and numeri
+   … velopment of an application for the visualization and analy- sis of Loto 6/49 and Joker draws. The application includes functionalities such as displaying recent d
+   … /49 and Joker draws. The application includes functionalities such as displaying recent draws, calculating the frequency of number occurrences, gener- ating visual
+   … e same statistical analysis web application was implemented for the Loto 6/49 and Joker draws. Each variant includes the same functionalities: dis- playing recent 
+
+[171] correctness=N
+   … ciency in cloud environments. Keywords: Operational Analytics, Latency Minimization, Data Consistency, Cache Invalidation, Load Balancing Introduction In the modern era of
+   … onments. Keywords: Operational Analytics, Latency Minimization, Data Consistency, Cache Invalidation, Load Balancing Introduction In the modern era of digital transformat
+   … e memory (NVM), which reduces energy consumption and speeds up cache access without losingconsistency. In this context, further research is needed to model Rediscache algo
+   … rchitecture is promising, in particular with a focus on automatic scaling and maintaining consistency in a cluster environment. Thus, the current discourse on using Redis 
+
+[171] cold_warm=N
+   … access. Malancioiu et al. (2022) [11] analyzed the mechanisms for reducing latency during cold start in serverless environments, pointing to Redis as a tool for pre
+   … parison accuracy, only response times during stable system operation, after the cache has warmed up, i.e. based on the "hot" cache, were taken into account to minim
+   …  based on the "hot" cache, were taken into account to minimize fluctuations caused by the first requests (coldcache). Response times were measured directly at the level of c
+
+[171] network=unspecified
+   …  architecture of a modern web service. The server infrastructure was based on a t3.medium AWS EC2 virtual instance with two virtual processors (vCPUs) and 4 GB of 
+   …  test environment. All scenarios were run on a single server with medium computing power (AWS EC2 t3.medium), which does not fully reflect the real conditions of p
+
+[172] correctness=N
+   …  gateways, such as caching of frequently used data, reducing database access, and payment validation procedures. By saving payment information and validation steps, Redis
+   … ing database access, and payment validation procedures. By saving payment information and validation steps, Redis improves general response time, having less burdening th
+   … ility and the rate of the payment systems in the cloud. For instance, it solves real-time consistencies, fault tolerance, scalability issues, and the problem with data persi
+   … -commerce and digital financial. Cloud infrastructure has made real-time fraud detection, validation, and complete transaction processing by payment gateways far better a
+
+[172] cold_warm=N
+   … ed to pre-populate Redis; it does that by loading the data from the database in case of a cache miss. This simplifies the application design as cache invalidation is hand
+
+[172] cache_state=N
+   … ransaction process without interruption. Moreover, because Redis already has features for expiration, session data can also be deleted after a certain time to make the sy
+
+[172] network=unspecified
+   … nvolving multiple payment gateways, discussion extends to cloud deployment platforms like AWS, Google Cloud, and Microsoft Azure and how Amazon ElastiCache and Goo
+   … s, discussion extends to cloud deployment platforms like AWS, Google Cloud, and Microsoft Azure and how Amazon ElastiCache and Google Memorystore as native services 
+
+[172] work_count=N
+   …  plays in cloud-based payment gateways, such as caching of frequently used data, reducing database access, and payment validation procedures. By saving payment information and
+   …  that the amount of data being retrieved from Redis in a second has grown, and thus, less database access time is required, which has enhanced the throughput. This merely serv
+   … day or whenever a company has a sale. Payment gateways must answer an exorbitantly larger number of requests without degradation of service. Redis guarantees the system will be c
+   … the transaction, the state of a user session, or the status of the payment. These reduced DB queries foster quick response time and guarantee users a slight delay in the 
+
+[172] repetitions=N
+   … is is due to Redi’s capability to deliver data from a memory spare base, hence minimizing repeated queries to the databases. Important data such as user session informa
+
+[173] correctness=N
+   … dy delves into various caching strategies, including Time-to-Live (TTL) settings, cache invalidation, and hybrid caching approaches that balance in-memory and edge cachin
+   …  The manuscript also explores the challenges and trade-offs involved in maintaining cache consistency, particularly in high-availability setups, and how Redis' persistence
+   … icularly in high-availability setups, and how Redis' persistence and CloudFront’s cache invalidation mechanisms can address these challenges. A significant part of the st
+   … tent delivery network, performance optimization, resilience, time-to- live (TTL), cache invalidation, hybrid caching. INTRODUCTION The rapid growth of the internet and th
+
+[174] correctness=N
+   …  web applications. The undeniable advantages of RDBMSes are structured data storage, data integrity and reliability, support for search operations, filtering and query a
+   … ons to retrieve records-all data is stored in the cache. However, this can lead to data inconsistency. Therefore, the presented approach can be used only for queries that 
+   …  regular access to the database. In the case of constant write operations to avoid data inconsistency, it is preferable to use unsigned read/write strategy, when data are 
+
+[174] network=unspecified
+   … ct of caching with different strategies on web application performance it is required to plan, prepare and perform experimental research. In order to plan it is re
+   … rformance it is required to plan, prepare and perform experimental research. In order to plan it is requird to define what will have significant impact on the perf
+
+[174] work_count=N
+   …  performance of web applications by the optimal use of caching strategies when performing database queries. Keywords: Caching NoSQL DBMS Performance Redis Relational DBMS Web a
+   … ed data has two advantages over storing key records [27]. Firstly, allows avoiding direct database access, since the data are stored immediately in serialized form and after r
+
+[177] correctness=N
+   … uld be considered as tentative. All the measurements available do not confirm a This is a consistent improvement in response-time due to caching. Count of database querie
+   …  the value in the case of a miss. Saves it in the database and caches it. On a write, the stale cache entry is invalidated [5]. Caching is not guaranteed to... Page 
+   … of a miss. Saves it in the database and caches it. On a write, the stale cache entry is invalidated [5]. Caching is not guaranteed to... Page 2 improve every request. Th
+   … ered to be much more skewed than in [6]. Application data stored in caches can also cause consistency issues with respect to the underlying database [8]. Thus it is desira
+
+[177] hit_rate=N
+   … mprove every request. The effect observed is dependent on the cost of the database query, cache hit rate, network latency, Serialization, cache configuration and test en
+   … e hit rate, network latency, Serialization, cache configuration and test environment. The hit rate will be based on the workload: request: It has been reported that pop
+   … ll also log the timings of the Postman. Not provide the number of queries to MySQL, Redis hit ratio, throughput, CPU or memory usage. X. LIMITATIONS There are some limit
+   … , throughput, CPU or memory measurements were provided, as cache benefit is a function of hit rate and workload [6], [12] the study does not make any claim as to how th
+
+[177] work_count=N
+   … ilable do not confirm a This is a consistent improvement in response-time due to caching. Count of database queries, throughput with concurrent load, CPU No measurements of and claims f
+   … number that limits its contribution Lack of observability and independent measurements of database queries and system resources. The reported values are therefore made availabl
+   … presentation of what the client sees end-to-end. may contain application processing time, database access time or cache time, network time etc. The observations The arithmetic
+   … not yet adequate [14], [16]. It will also log the timings of the Postman. Not provide the number of queries to MySQL, Redis hit ratio, throughput, CPU or memory usage. X. LIMITA
+
+[179] hit_rate=N
+   … ermintaan diterima, sistem terlebih dahulu memeriksa apakah data sudah tersedia di Redis (cache hit). Jika data ditemukan, API langsung mengembalikan hasil tersebut ke k
+   …  telah berisi data hasil query sebelumnya sehingga sebagian besar permintaan menghasilkan cache hit. Pengujian dilakukan menggunakan load testing tool k6, yang berfungsi
+   … etika cache belum sepenuhnya terisi. Hal ini mengindikasi efisiensi redis dalam membangun cache hit ratio yang tinggi dalam waktu singkat, terutama pada API dengan pola 
+
+[179] repetitions=N
+   … f Redis was able to reduce the average response time by up to 69% and increase throughput three times compared to the condition without Redis. The best performance is obta
+
+[180] correctness=N
+   …  relational databases (such as PostgreSQL) that rely heavily on I/O operations and strict consistency [2, 13–15]. To address performance degradation issues caused by datab
+   … ket encryption and node hopping in Software-Defined Wide Area Network (SD-WAN) topologies consistently add significant RTT overhead, particularly during the TCP handshake p
+   … f each database can be measured purely, so that test results are deterministic and can be consistently reproduced across various test scenarios [6]. 117 Pebrianto, Iradat M
+   … SQL v16.1, and Redis v7.2. The WireGuard VPN nodes were configured locally to establish a consistent baseline network delay 2.5 Mathematical Modeling: Performance Bottlen
+
+[180] hit_rate=N
+   … can assume that Redis's internal processing time is close to zero (𝐿𝑐𝑎𝑐ℎ𝑒𝑖 ≈ 0). When the cache hit ratio reaches the optimal state, Equation 2 can be simplified to the 
+   … on (path-cutting) mechanism performed by the caching middleware. In the optimal scenario (Cache Hit), the application layer directly obtains data from Redis memory, thus
+   … ures. Second, the caching performance benchmarks primarily focused on an optimal state of cache hit ratios to isolate the core theoretical modeling. Consequently, the sy
+   …  proved to be a highly effective structural mitigation strategy, provided that an optimal cache hit ratio is maintained. According to the mathematical modeling proposed 
+
+[180] work_count=N
+   … ] on bottlenecks in modern web architecture identified that “excessive use of synchronous database queries” and the “N+1 query problem” are the primary causes of backend Time t
+   … ns is no longer limited by server computation speed, but rather is dictated solely by the number of queries generated by the framework multiplied by network encryption latency. 
+
+[180] repetitions=N
+   … technologies. 2.1 ORM Performance Analysis Query execution through an ORM consumes two to three times more memory [21, 22], consumes higher CPU utilization [6], and execut
+   … case scenario (Cache Miss), the N+1 sequential queries generated by the ORM are forced to repeatedly traverse the WireGuard tunnel to PostgreSQL. Each of these query pa
+   … ential workload was executed to trigger the N+1 problem. Each set of queries was executed 100 times (iterations) sequentially to avoid temporary network biases, then ave
+   … ng, stating that ORMs add middleware that consumes memory and instruction execution up to 5 times slower than Raw SQL. When this barrage of ORM queries hits PostgreSQL
+
+[180] dispersion=N
+   …  al. noted that packet encryption and node hopping in Software-Defined Wide Area Network (SD-WAN) topologies consistently add significant RTT overhead, particular
+   … luctuating bandwidth typical of multi-region public cloud deployments or production-scale SD-WAN infrastructures. Second, the caching performance benchmarks prima
+   … n latency. Therefore, ORM-based applications distributed over encrypted networks (such as SD-WAN or VPN) absolutely must be accompanied by a reliable intermediate
+
+[185] network=unspecified
+   … ons but that rarely change. Some typical examples include lists of countries, currencies, regions, ZIP codes, payment types or any kind of dropdown configurations. De
+   … intaining equal hosting conditions for each service. All experiments were executed on the same machine with identical environment settings, including initial system load, b
+   …  a dedicated GET endpoint to avoid cross-interference and ensure repeatable measurements. Azure Cosmos DB was selected as the primary data source, allowing experimen
+   … work round-trip latency was intentionally preserved to match real-world cloud conditions. Azure Cosmos DB is used as a source of truth for all lookup data. Key confi
+
+[189] correctness=N
+   …  digital systems. However, many small printing businesses continue to face delays, data inconsistencies, and limited real-time monitoring due to conventional order managemen
+   … mately 500 daily transactions are recorded manually, causing delays, input errors, data inconsistencies, and difficulties in monitoring real-time progress. These limitations
+   … ted practice for supporting high-performance transactional systems while maintaining data consistency and reliability (Hartanto et al., 2023). Despite these advancements, 
+   … lational Database Management Systems (RDBMS) for handling structured data with ACID-based integrity (Salunke & Ouda, 2024). It efficiently performs data insertion, updat
+
+[189] hit_rate=N
+   … ) configuration that dynamically adjusts cache expiration based on transaction volume and cache hit ratio offering a more efficient approach than static caching used in 
+   … s per second, reflecting improved concurrency handling and system stability. The measured cache hit ratio reached 87%, indicating that most user requests were successful
+   …  adaptive TTL mechanism ensures that only relevant data remain cached, maintaining a high cache hit ratio and optimal memory usage. This interpretation aligns with findi
+
+[189] work_count=N
+   … ster storage layers (Uzzaman et al., 2024). This approach reduces the frequency of direct database access, thereby decreasing server workload and improving system responsivene
+   …  may occur under heavy traffic, requiring the integration of caching mechanisms to reduce database load (Zulfa et al., 2020). Scrum, as an Agile methodology, emphasizes iter
+   … .g., users_page_1, orders_page_1) with JSON values cached for one hour, reducing repeated database queries. Fig. 3 Order Data Structure Modeling The code caches order queries i
+   … requently accessed data were automatically stored in Redis to reduce dependency on direct database queries. The caching process was handled by the following procedure: // Pseud
+
+[189] repetitions=N
+   … format (e.g., users_page_1, orders_page_1) with JSON values cached for one hour, reducing repeated database queries. Fig. 3 Order Data Structure Modeling The code cache
+   … dis caching improved scalability and responsiveness, enabling the system to handle nearly three times more users than the MySQL-only setup. Table 10 Stress Testing Results
+   …  time after Redis integration. This proves that the caching mechanism effectively reduces repeated SQL queries and optimizes database interactions under concurrent load
+
+[189] dispersion=N
+   … site Speed Before Redis Implementation Request Response Time (millisecond) Size (KB) Mean Min Max Users 11.228 9.160 13.873 1.656 KB Orders 16.954 12.342 23.747 53.985
+   … bsite Speed After Redis Implementation Request Response Time (millisecond) Size (KB) Mean Min Max Users 2.148 1.797 2.805 1.648 KB Orders 4.697 3.439 5.786 52.565 KB A
+
+[196] correctness=N
+   … payload size were measured and visualized. The experimental results demonstrate that gRPC consistently outperforms REST in terms of latency, stability, and payload efficien
+   … sizes differ between JSON and Protobuf, and how does this affect performance?  Does gRPC consistently outperform REST in both cached and non-cached scenarios?  Which prot
+   … T in both cached and non-cached scenarios?  Which protocol provides better stability and consistency under repeated requests? 5. Problem Statement Microservice-based appl
+   … comparison between REST and gRPC in terms of latency, payload efficiency, and performance consistency, both with and without Redis caching. This creates uncertainty for de
+
+[196] hit_rate=N
+   … ze (bytes):  JSON size for REST  Protobuf size for gRPC Additional observations include cache hit/miss behavior and performance consistency across multiple executions.
+
+[196] work_count=N
+   … improving microservice performance by combining caching and batching strategies to reduce database load and enhance throughput. While significant improvements were achieved,
+   … hile caching mechanisms such as Redis are known to improve system performance by reducing database access time, their impact may vary depending on the communication protocol u
+   … study demonstrated that integrating caching and batching mechanisms significantly reduces database load and improves system throughput. However, it primarily focused on opti
+   …  factors. The study focuses on the following key metrics:  Latency (ms):  Cold latency (database access)  Warm latency (cache access)  Payload Size (bytes):  JSON size fo
+
+[209] correctness=N
+   … ility risks (due to caching of interactive elements) and the need for mechanism to manage stale UI fragments. Mertz, J., & Nunes, I. (2020). Understanding Applicatio
+   … s must decide what/when to cache, risk of outdated data, and the necessity for adaptive invalidation strategies. The survey provides patterns and guidelines for managing 
+   … alid, cached data is rendered instantly, skipping server requests. • A background process verifies freshness and updates outdated cache items. 3. Cache Expiry: • Cached
+   … hed data is rendered instantly, skipping server requests. • A background process verifies freshness and updates outdated cache items. 3. Cache Expiry: • Cached data incl
+
+[209] repetitions=N
+   … a ABSTRACT E-commerce websites often face performance issues due to heavy product images, repeated server requests, and inefficient resource management, leading to high
+
+[234] correctness=N
+   … ng alone by approximately 86.97%, and the hybrid approach of caching with batching offers consistent low latency with minimal database load. This confirms that a combined
+   … ng with batching. Our goal is to determine which method—or combination— provides the most consistent and scalable performance improvement. We designed and implemented a S
+   … tem efficiency and latency?  Which approach—caching, batching, or both—delivers the most consistent performance benefits in repeated access scenarios? 5. Problem Stateme
+   … s to applied tutorials. However, opportunities remain for research in intelligent cache invalidation, adaptive batch sizes, and AI-driven International Research Journal o
+
+[235] correctness=N
+   … scale web application with and without in-memory, time-to- live-based caching and found a consistent drop in response time under identical workloads, though they note tha
+   … mization pipeline. Study Table 1: Summary of caching- and CDN-related studies Key Finding Consistent response-time reduction vs. no caching Caching & CDN review Layers ar
+   …  on above-the-fold hero images, since deferring them would delay LCP rather than help it, consistent with the preload-versus-lazy-load distinction discussed in Section 2.
+   … timization ranged from 1.8 MB for portfolio sites to 4.6 MB for e-commerce sites, broadly consistent with the page-weight figures reported in the HTTP Archive's Web Alman
+
+[235] cold_warm=N
+   … file), and the results were averaged per site to reduce run-to-run variance caused by CDN warm-up and background network noise. Runs whose load time deviated by mor
+
+[235] cache_state=N
+   … eable [7] Focus / Technique Limitation Tripathi & Umar [6] In-memory server-side caching, TTL- based Small-scale application only Browser, server, and database cac
+
+[235] dispersion=N
+   … evice, “4G” network profile), and the results were averaged per site to reduce run-to-run variance caused by CDN warm-up and background network noise. Runs whose load t
+   …  CDN warm-up and background network noise. Runs whose load time deviated by more than two standard deviations from a site's own mean were discarded and re- collected. All metrics
+
+[245] correctness=N
+   … udied independent draws from a distribution but, again, used total misses as the cost. To validate our theoretical results, we use a static Zip- fian popularity distrib
+   … es shift—e.g., moving from Dito Di+1 in our model—a fre- quency approach may take time to correct its frequency estimates. This results in older items persisting in th
+   …  caching Many applications need to ensure that the content con- veyed to end users is not stale. Developers achieve this by specifying an expiration time for each it
+   … fifty requests was 570ms with a deviation of 180ms. This leads a cost-aware strategy to incorrectly favor some pages over others. HC- Class alleviates this by reducing s
+
+[245] cold_warm=N
+   … ored as random 32B strings in a table with object identifier as the primary key. Relating cache misses to throughput. To understand the association between miss rate and 
+
+[245] network=unspecified
+   …  speak to this demand, as does their point-and-click availability on cloud platforms like Heroku via MemCachier [38], EC2 via ElastiCache [4], and Azure via Azure Red
+   … lability on cloud platforms like Heroku via MemCachier [38], EC2 via ElastiCache [4], and Azure via Azure Redis Cache [7]. Caching performance is determined by the w
+   … n cloud platforms like Heroku via MemCachier [38], EC2 via ElastiCache [4], and Azure via Azure Redis Cache [7]. Caching performance is determined by the workload an
+   … , 33, 54]. Our model is reminiscent of older work (e.g., [24]) that studied independent draws from a distribution but, again, used total misses as the cost. To val
+
+[245] dispersion=N
+   … correctly favor some pages over others. HC- Class alleviates this by reducing some of the variance, but it still performs worse than the cost-oblivious HC. For this app
+   … ean tput. Miss ∆ tput. (objs.) (kreq/s) rate (kreq/s) rate Zipfian (α≈1,N = 105) 39k 18.1 ±0.22 0.11 20.2 ±0.18 0.09 10.3% 3k 9.1 ±0.09 0.38 10.5 ±0.06 0.31 13.5
+   …  tput. (objs.) (kreq/s) rate (kreq/s) rate Zipfian (α≈1,N = 105) 39k 18.1 ±0.22 0.11 20.2 ±0.18 0.09 10.3% 3k 9.1 ±0.09 0.38 10.5 ±0.06 0.31 13.5% Zipfian (α= 0.
+   … rate (kreq/s) rate Zipfian (α≈1,N = 105) 39k 18.1 ±0.22 0.11 20.2 ±0.18 0.09 10.3% 3k 9.1 ±0.09 0.38 10.5 ±0.06 0.31 13.5% Zipfian (α= 0.75,N = 106) 125k 7.5 ±0.
+
+[261] correctness=N
+   … put, server response time, and failure rate. Findings – The results show that web caching consistently outperformed load balancing across all metrics. At 250 concurrent use
+   … ental Environment The experimental environment was designed to ensure reproducibility and consistency during performance evaluation. All experiments were conducted within 
+   … n between the load balancing and web caching scenarios. The use of virtualization enables consistent resource allocation and ensures that both architectures were evaluate
+   … gurations under varying levels of concurrent users. The results indicate that web caching consistently achieves lower latency than load balancing across all tested workload
+
+[261] cold_warm=N
+   … diately delivered to the user without involving the backend server [15]. In the case of a cache miss, the request is forwarded to the E- learning server, which retrieves 
+   … iginal content and returns it to the cache. The Varnish Cache then stores the content for subsequent requests and forwards the response to the user. By serving repeated requests 
+   … res the content for subsequent requests and forwards the response to the user. By serving repeated requests directly from the cache, this architecture significantly reduces red
+   … calability for E-learning platforms dominated by repetitive content access. By offloading repeated requests from backend servers, caching enables systems to handle increasing u
+
+[261] cache_state=N
+   … ches. Additionally, further studies could investigate the impact of cache policies, cache expiration strategies, and dynamic content behavior on system performance. AUTHO
+
+[261] hit_rate=N
+   …  the cache first checks whether the requested content is available in its storage. When a cache hit occurs, the content is immediately delivered to the user without invo
+
+[261] work_count=N
+   … educe latency by distributing workloads across servers [17] . 2) Throughput, measures the number of requests successfully processed per unit of time. Load balancing improves thro
+   … and web caching under varying user load conditions. Throughput measurements represent the number of requests successfully processed per second. The result is shown in Table 2. Ta
+   … balancing is lower than that of web caching because web caching fundamentally reduces the number of requests that must be processed by the more computationally intensive backend 
+
+[261] repetitions=N
+   … urrent users, web caching reduced latency by 9.9%, improved throughput by approximately 4.5 times, decreased server response time by 96.6%, and lowered failure rate by
+   … ervers by serving frequently requested content directly from cache, reducing the need for repeated processing at the backend server. Despite these contributions, existi
+   … res the content for subsequent requests and forwards the response to the user. By serving repeated requests directly from the cache, this architecture significantly red
+   … balancing across all tested workloads. Web caching improves throughput by approximately 4.5 times compared to load balancing at 250 concurrent users. Further illustrat
+
+[262] correctness=N
+   … new and returning users. However, its effectiveness depends on prediction accuracy, and incorrect predictions may waste storage and bandwidth. It also introduces addit
+
+[262] cold_warm=N
+   … onal caching techniques like localStorage are reactive and mainly improve performance for repeat visits. They do not handle first-time users or new navigation paths effecti
+   … r behavior. 5. Prediction accuracy may drop for new users due to lack of historical data (cold start problem). 6. Background prefetching can increase unnecessary ne
+
+[262] repetitions=N
+   … caching using localStorage helps improve performance by storing data locally and reducing repeated network requests. However, it is reactive and only works after a user
+   … uirement of this study is to improve web performance, especially for first-time users and repeated navigation. The system should reduce page load time, decrease network
+
+[273] correctness=N
+   …  system efficiency. As user loads increase to 100-300 users, the CDN continues to provide consistent performance, improving throughput by up to 217%, while the non-CDN se
+   … vements in request handling capabilities. Without a CDN, the system struggled to maintain consistent performance beyond 100 users, while the CDN-enhanced setup scaled eff
+   …  and even under heavier loads (500–1000 users), performance remained stable, with the CDN consistently reducing wait times by over 50%. For students, faster response times 
+   … icularly under varying user loads. For low to moderate traffic, the CDN and Varnish Cache consistently provide substantial performance improvements, with a throughput incre
+
+[273] cold_warm=N
+   …  the request to the web server. Conversely, if the content is not available in the cache (cache miss), the CDN server will forward the request to the web server to retrie
+
+[273] hit_rate=N
+   … heck the availability of the requested content in its cache. If the content is available (cache hit), the response is directly provided to the client without forwarding 
+
+[273] work_count=N
+   …  specific performance bottlenecks due to their high number of concurrent users, extensive database queries, and the need to serve large multimedia files. Peak usage periods, su
+   … s research is Apache JMeter. The parameters measured include: 1) 2) 3) 4) Throughput: The number of requests processed per second [25]. Response Time: The time taken by the serve
+
+[273] repetitions=N
+   … contribute to faster load times, its effectiveness diminishes when large files need to be repeatedly downloaded by new users or when content is not cached efficiently [
+
+[283] work_count=N
+   … -response time with and without using web caching is shown in Fig. 6. In general when the number of requests increases, the response time increases. As shown in the Fig. 6, it ca
+
+[302] cold_warm=N
+   …  were not supplied for independent reanalysis. Unpaired production before/after CDN cache warmth, network conditions and measurement variation were not systematical
+
+[302] hit_rate=N
+   … tion • Observed: The selected bypass request classes returned DYNAMIC rather than an edge-cache HIT. • Not established: The dummy logged-in-style cookie is a predicate t
+
+[365] correctness=N
+   …  from 19.58 ms to 17.03 ms and decreased database queries by 74.96%. However, LRU was not consistently superior, particularly when workloads had sufficient cache capacity o
+   … , 2024). The same tax object may be accessed repeatedly within a short service session to verify its identification number, current-year liability, or payment status.
+   … ive (Sinaga et al., 2025). These findings support the evaluation of both API models under consistent data and workload conditions. Cache effectiveness is highly dependent
+   … ? The contribution of this study was a reproducible comparison framework and cache-policy validation based on latency, throughput, cache performance, database activity, r
+
+[365] network=unspecified
+   … t not consistently from recency-aware replacement. Mixed traffic occupied an intermediate region: REST showed a small L advantage, while GraphQL favored S. This suppo

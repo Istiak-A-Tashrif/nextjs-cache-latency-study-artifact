@@ -1,0 +1,962 @@
+[
+ {
+  "id": "https://openalex.org/W4403825846",
+  "doi": "https://doi.org/10.32628/cseit241051067",
+  "title": "The Impact of Server-Side Rendering on UI Performance and SEO",
+  "year": 2024,
+  "type": "article",
+  "venue": "International Journal of Scientific Research in Computer Science Engineering and Information Technology",
+  "is_oa": true,
+  "pdf": "https://ijsrcseit.com/index.php/home/article/download/CSEIT241051067/CSEIT241051067",
+  "landing": "https://doi.org/10.32628/cseit241051067",
+  "cited_by": 6,
+  "queries": [
+   "\"server-side rendering\" performance",
+   "\"client-side rendering\" performance",
+   "\"server side rendering\" \"client side rendering\""
+  ],
+  "abstract": "This article explores the impact of Server-Side Rendering (SSR) on UI performance and Search Engine Optimization (SEO) in modern web development. It examines how SSR addresses the challenges faced by Single-Page Applications (SPAs) and content-rich websites by improving initial page load times, enhancing crawlability, and facilitating faster indexing. The article delves into the technical aspects of SSR implementation, discussing popular frameworks like Next.js, Nuxt.js, and Angular Universal. It also analyzes the performance benefits of SSR, including reduced Time to First Contentful Paint (FCP) and improved SEO scores across various web application types and network conditions. The article further explores optimization techniques such as code splitting, caching strategies, and streaming SSR, providing a comprehensive overview of SSR's role in creating faster, more discoverable, and user-friendly web applications.",
+  "pre_idx": 0
+ },
+ {
+  "id": "https://openalex.org/W7216789892",
+  "doi": null,
+  "title": "Enhancing Angular Applications with Server-Side Rendering (SSR)",
+  "year": 2023,
+  "type": "article",
+  "venue": "International Journal of Intelligent Systems and Applications in Engineering",
+  "is_oa": true,
+  "pdf": "https://ijisae.org/index.php/IJISAE/article/download/7033/5960",
+  "landing": "https://ijisae.org/index.php/IJISAE/article/view/7033",
+  "cited_by": 0,
+  "queries": [
+   "\"server-side rendering\" performance",
+   "\"server side rendering\" \"client side rendering\""
+  ],
+  "abstract": "This paper delves into the, Server-Side Rendering (SSR) in Angular has become a pivotal technique for enhancing web application performance. By rendering pages on the server instead of the client browser, SSR results in faster initial page load times, improved SEO optimization, and better accessibility. Angular's Universal framework equips developers with the tools necessary to implement SSR, allowing for pre-rendering of HTML content before it reaches the client. Recent advancements include streamlined hydration processes, simplified SSR integration, and enhanced support for modern web features like lazy loading and caching. This paper explores these developments and their impact on optimizing performance, user experience, and search engine rankings for Angular applications.",
+  "pre_idx": 2
+ },
+ {
+  "id": "https://openalex.org/W7161588364",
+  "doi": "https://doi.org/10.52783/jisem.v9i3.76",
+  "title": "Design and Performance Optimization of Server-Side Rendering Systems in Modern Web Applications",
+  "year": 2024,
+  "type": "article",
+  "venue": "Journal of Information Systems Engineering & Management",
+  "is_oa": true,
+  "pdf": "https://doi.org/10.52783/jisem.v9i3.76",
+  "landing": "https://doi.org/10.52783/jisem.v9i3.76",
+  "cited_by": 1,
+  "queries": [
+   "\"server-side rendering\" performance",
+   "\"client-side rendering\" performance",
+   "\"server side rendering\" \"client side rendering\"",
+   "Next.js performance evaluation",
+   "React rendering performance comparison"
+  ],
+  "abstract": "Server-side rendering has also become relevant again due to the growing importance of the quality of web applications based on how fast meaningful content is delivered, the effectiveness with which browser resources are utilized, and the dependability with which pages can be searchable. This paper explores the performance optimization and design of server-side rendering systems in modern web applications, especially Next.js.They used a secondary empirical research design on a corpus of 20 scholarly sources published prior to January 2024, 12 benchmark-oriented studies and 8 architectural or SSRcentered studies. Two parameters of analysis were discussed: initial render efficiency, indicated by time-to-interactive, first render and page-load metrics; and resource efficiency, indicated by bundle size, cost to manipulate the DOM, memory usage, and code footprint. Analysis indicates that SSR has a consistent beneficial impact on initial content delivery compared to normal client-side rendering, though the best overall performance is achieved when combining SSR with code splitting, caching, image optimization, deferred hydration, and reducing of the dom. The Next.js works well, as it provides all those features in a single framework. The results have shown that SSR is not sufficient on its own to ensure maximum overall performance at a time when the client loads are still high. The work thus justifies the use of a layered optimization model where server-first delivery is accompanied by a firm control over client-side execution.",
+  "pre_idx": 3
+ },
+ {
+  "id": "https://openalex.org/W4412868016",
+  "doi": "https://doi.org/10.59573/emsj.9(3).2025.21",
+  "title": "Optimizing Enterprise Web Performance Through Server-Side Rendering: A Next.Js Framework Implementation",
+  "year": 2025,
+  "type": "article",
+  "venue": "European Modern Studies Journal",
+  "is_oa": true,
+  "pdf": "https://lorojournals.com/index.php/emsj/article/download/1391/1357",
+  "landing": "https://doi.org/10.59573/emsj.9(3).2025.21",
+  "cited_by": 2,
+  "queries": [
+   "\"server-side rendering\" performance",
+   "\"server side rendering\" \"client side rendering\"",
+   "Next.js performance evaluation",
+   "React rendering performance comparison"
+  ],
+  "abstract": "Server-Side Rendering (SSR) has become an important technology for addressing performance and SEO challenges for companies developing web apps for large audiences. This article explores the implementation of an SSR framework based on Next.js technology for high-traffic enterprise applications and presents architectural patterns that support optimal implementation performance. The technical framework provided by Next.js included the use of dynamic routing, incremental static regeneration, and hybrid models, allowing for client-side interactivity with server-side content regens. The production deployment in an education platform used by thousands of concurrent users illustrated significant improvements in Time-to-First Byte metrics, bounce rates, and overall visibility/searchability by search engines. In conclusion, study results suggest that implementing SSR with a framework like Next.js offered considerable value for performance-oriented applications requiring rapid content delivery and significant SEO performance. The study further contributes to the discourse around modern web architecture decisions, as well as providing applied insights for organizations wanting to ensure their digital architectures can scale speed and visibility in competitive online markets.",
+  "pre_idx": 6
+ },
+ {
+  "id": "https://openalex.org/W7128299788",
+  "doi": "https://doi.org/10.15680/ijctece.2023.0604010",
+  "title": "Improving Enterprise Web Responsiveness through Server-Side Rendering in Next.js",
+  "year": 2023,
+  "type": "article",
+  "venue": "International Journal of Computer Technology and Electronics Communication",
+  "is_oa": true,
+  "pdf": "https://ijctece.com/index.php/IJCTEC/article/download/432/387",
+  "landing": "https://doi.org/10.15680/ijctece.2023.0604010",
+  "cited_by": 0,
+  "queries": [
+   "\"server-side rendering\" performance",
+   "\"client-side rendering\" performance",
+   "\"server side rendering\" \"client side rendering\"",
+   "Next.js performance evaluation"
+  ],
+  "abstract": "Web applications used in the enterprise need to support performance, scalability, and search engine optimization, especially when meeting the needs of large and varied populations. Although client-side rendering (CSR) is popular, it may cause a delay, uneven Belg loading times, and accessibility issues, particularly in the high-traffic environment. This paper explores the server-side rendering (SSR) as a performance-optimizing architecture with reference to its application to Next.js. The server pre-renders the pages in SSR, thereby serving entirely hydrated HTML to the client, and thus more robust on Time-to-First Byte (TTFB), improved SEO, and more uniform user experience in bad network situations. Hybrid rendering models based on SSR and rendered with static generation, hydration on the client-side are also discussed in the paper, and routing, caching, and deployment issues of large-scale systems are discussed. Real world implementation experience shows that SSR can greatly shorten the page load times, decrease the bounces and increase the accessibility, especially with enterprises. The results put SSR in a strategic place of development of scalable, high-performing and user-friendly enterprise web applications. Being able to enhance the visibility of the search engine and lower the latency, it is demonstrated that SSR is a good option to be implemented by the enterprises aiming to optimize the user experience and the efficiency of the operations. The study underlines that it is crucial to choose the right rendering mechanisms to guarantee the effective implementation of enterprise web platforms that can support the increased needs of the contemporary digital services",
+  "pre_idx": 7
+ },
+ {
+  "id": "https://openalex.org/W7128535029",
+  "doi": "https://doi.org/10.63282/3050-9416.ijaibdcms-v7i1p112",
+  "title": "Comparative Analysis of Client-Side vs. Server-Side Rendering for Large-Scale Content Platforms",
+  "year": 2026,
+  "type": "article",
+  "venue": "International Journal of AI BigData Computational and Management Studies",
+  "is_oa": true,
+  "pdf": "https://ijaibdcms.org/index.php/ijaibdcms/article/download/381/373",
+  "landing": "https://doi.org/10.63282/3050-9416.ijaibdcms-v7i1p112",
+  "cited_by": 2,
+  "queries": [
+   "\"server-side rendering\" performance",
+   "\"client-side rendering\" performance",
+   "\"server side rendering\" \"client side rendering\""
+  ],
+  "abstract": "Modern large-scale content platforms such as digital news publishers, e-commerce marketplaces, streaming discovery pages, and knowledge portals must serve millions of users with highly variable devices, network conditions, and personalization requirements. Rendering strategy plays a pivotal role in determining performance, scalability, operational cost, and search engine visibility. This paper presents an in-depth comparative analysis of Client-Side Rendering (CSR) and Server-Side Rendering (SSR), evaluating their impact across user-centric metrics (Core Web Vitals), infrastructure cost, caching efficiency, SEO effectiveness, and fault tolerance. Building upon prior foundational research [1], this study extends the analysis to include hybrid rendering models, streaming SSR, selective hydration, and edge-based rendering. Real-world case studies from Netflix, Twitter Lite, and Walmart are examined to derive architectural patterns applicable to large-scale platforms. The paper concludes that hybrid, route-aware rendering strategies offer the most sustainable solution for performance-critical, content-heavy systems.",
+  "pre_idx": 8
+ },
+ {
+  "id": "https://openalex.org/W7155600583",
+  "doi": "https://doi.org/10.55041/ijsrem61203",
+  "title": "Server-Side Rendering (SSR) vs Client-Side Rendering (CSR) in React/Next.js: A Comparative Study on Performance, SEO, and Developer Experience",
+  "year": 2026,
+  "type": "article",
+  "venue": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+  "is_oa": false,
+  "pdf": null,
+  "landing": null,
+  "cited_by": 2,
+  "queries": [
+   "\"server-side rendering\" performance",
+   "\"client-side rendering\" performance",
+   "\"server side rendering\" \"client side rendering\""
+  ],
+  "abstract": "Modern web application development has been shaped profoundly by the evolution of rendering strategies. This paper presents a comprehensive comparative study of Server-Side Rendering (SSR) and Client-Side Rendering (CSR) as implemented in the React and Next.js ecosystems. The research benchmarks both approaches across three critical dimensions: application performance (measured via Core Web Vitals including Largest Contentful Paint, First Input Delay, and Cumulative Layout Shift), Search Engine Optimization (SEO) effectiveness, and developer experience. Through controlled experiments, literature review, and analysis of real-world case studies, we demonstrate that SSR consistently outperforms CSR for content-heavy, SEO-critical applications, while CSR excels in highly interactive, single-page application scenarios. Next.js emerges as a compelling full-stack framework that bridges this gap by offering hybrid rendering capabilities including Static Site Generation (SSG) and Incremental Static Regeneration (ISR). Our findings provide actionable guidelines for web development practitioners and architects when choosing a rendering strategy for their specific use case. Keywords: Server-Side Rendering, Client-Side Rendering, React, Next.js, Core Web Vitals, SEO, Static Site Generation, Web Performance, Developer Experience, Hydration Previous Deepfake Media Detection Framework Using Machine Learning with Multimodal Feature Extraction for Real and Synthetic Content",
+  "pre_idx": 10
+ },
+ {
+  "id": "https://openalex.org/W4387704051",
+  "doi": "https://doi.org/10.7753/ijcatr1210.1004",
+  "title": "Analyzing the Impact of Next.JS on Site Performance and SEO",
+  "year": 2023,
+  "type": "article",
+  "venue": "International Journal of Computer Applications Technology and Research",
+  "is_oa": true,
+  "pdf": "https://doi.org/10.7753/ijcatr1210.1004",
+  "landing": "https://doi.org/10.7753/ijcatr1210.1004",
+  "cited_by": 38,
+  "queries": [
+   "\"server-side rendering\" performance",
+   "\"client-side rendering\" performance",
+   "\"server side rendering\" \"client side rendering\""
+  ],
+  "abstract": "Next.JS is a robust framework that improves website performance and SEO through various optimization techniques. In addition to implementing Incremental Static Regeneration (ISR) and reducing JavaScript bundle size through code splitting and React. Lazy and Suspense components, the site also supports multiple languages through the use of the next-i18next library. This enhances the user experience for visitors in different languages and improves SEO by allowing search engines to index the different language versions of the site. The site also uses the next-optimized images library to optimize images, further improving page load time and the user experience. Overall, the use of these techniques leads to a significant improvement in the performance of the site. Apart from the optimization techniques mentioned above, Next.JS also offers server-side rendering, allowing faster initial load times and improved website performance. This is achieved by rendering the HTML on the server before sending it to the client rather than relying on the client to render the page. This can be especially beneficial for websites with large amounts of data or content, as it reduces the workload on the client and improves the user experience. Furthermore, Next.JS also allows for easy website deployment and hosting, with options for hosting on platforms such as Vercel and GitHub Pages. These hosting options provide developers with a convenient and hassle-free way to deploy their websites, making it easier to focus on building and optimizing the site.Next.JS is a comprehensive framework that offers a wide range of optimization techniques and tools for improving website performance and SEO.Its server-side rendering capabilities, support for multiple languages, and easy deployment options make it ideal for developers looking to create high-performing and user-friendly websites. In addition to its optimization and performance-enhancing capabilities, Next.JS also offers a range of features that make it easier for developers to build and maintain their websites. For example, it provides a hot reloading feature that allows developers to make changes to their code and see the results in real time without manually refreshing the page. This can be a huge timesaver for developers, allowing them to quickly test and iterate on their code without needing tedious manual refreshing. Finally, Next.JS also offers automatic code splitting, allowing faster load times by only loading the code needed for a particular page or route. This can be especially beneficial for websites with a large amount of content, as it reduces the amount of code that needs to be loaded on each page, improving the user experience and reducing the workload on the server.",
+  "pre_idx": 13
+ },
+ {
+  "id": "https://openalex.org/W7215852021",
+  "doi": null,
+  "title": "Rendering performance comparison of react, vue, next, and nuxt",
+  "year": 2023,
+  "type": "article",
+  "venue": "Jurnal Mantik",
+  "is_oa": true,
+  "pdf": "https://iocscience.org/ejournal/index.php/mantik/article/download/4242/3010",
+  "landing": "https://iocscience.org/ejournal/index.php/mantik/article/view/4242",
+  "cited_by": 11,
+  "queries": [
+   "\"server-side rendering\" performance",
+   "\"client-side rendering\" performance",
+   "\"server side rendering\" \"client side rendering\"",
+   "Next.js performance evaluation",
+   "React rendering performance comparison"
+  ],
+  "abstract": "This article presents a comprehensive analysis of the rendering performance of four popular JavaScript frameworks: React, Vue, Next.js, and Nuxt.js. In an increasingly competitive web development landscape, performance optimization is paramount. By exploring various benchmarks, profiling tools, and real-world use cases, this study delves into how these frameworks handle rendering, component updates, and server-side rendering (SSR). The results offer developers valuable insights into choosing the most suitable framework for their projects, with a focus on delivering optimal user experiences and efficient web applications. The results conducted with WebPageTest, PageSpeedInsight, and GTMetrix show that Vue is the fastest in the average result tested with Webpage Test with 0.9s compared to Nuxt with 2.2s. For PageSpeed Insight, React outperforms other frameworks with 2.8s compared to the highest which is Next with 3.9s. In GTMetrix test, Next turns out to be the fastest framework with 0.8s, while React is the slowest with 1.4s",
+  "pre_idx": 16
+ },
+ {
+  "id": "https://openalex.org/W4395091114",
+  "doi": "https://doi.org/10.34148/teknika.v13i1.769",
+  "title": "Comparison of Web Page Rendering Methods Based on Next.js Framework Using Page Loading Time Test",
+  "year": 2024,
+  "type": "article",
+  "venue": "Teknika",
+  "is_oa": true,
+  "pdf": "https://ejournal.ikado.ac.id/index.php/teknika/article/download/769/310",
+  "landing": "http://dx.doi.org/10.34148/teknika.v13i1.769",
+  "cited_by": 36,
+  "queries": [
+   "\"server-side rendering\" performance",
+   "\"client-side rendering\" performance",
+   "\"server side rendering\" \"client side rendering\"",
+   "Next.js performance evaluation",
+   "React rendering performance comparison"
+  ],
+  "abstract": "In the rapidly developing digital age, websites have become indispensable for interaction, information dissemination and transaction. To improve the performance of web applications, choosing the right rendering technology is critical. Next.js is a framework designed to overcome React's limitations in server-side rendering. This study investigates the effectiveness of Client-side Rendering (CSR), Server-side Rendering (SSR), and Static Site Generation (SSG) on the Next.js-based Filmku website using the loading time method. The study concentrates on page loading speed, complete page rendering speed, and user experience. The authentication page takes 422 ms to complete the CSR process, which is 57.41% slower than the SSG finish time of 180 ms and 34.88% slower than SSR, which completes the authentication page in 274 ms. On the Profile page, SSG completes the page rendering process much faster, taking only 524 ms, which is 25.79% faster than SSR's completion time of 706 ms and even 13.75% faster than CSR's completion time of 608 ms. The SSG rendering method completed in 1,135 ms on the main page, which is 15.93% faster than the CSR completion time of 1,350 ms and 25.57% faster than the SSR completion time of 1,525 ms. It is evident that SSG has a faster rendering speed compared to the other methods. However, it should be noted that CSR may result in slower initial page load times. SSR can provide stable rendering times, but it can also burden the server as every client request is fully processed on the server.",
+  "pre_idx": 17
+ },
+ {
+  "id": "https://openalex.org/W7116869356",
+  "doi": "https://doi.org/10.1109/access.2025.3647563",
+  "title": "Performance Optimization Strategies for Large-Scale Web Applications Using Next.Js",
+  "year": 2025,
+  "type": "article",
+  "venue": "IEEE Access",
+  "is_oa": true,
+  "pdf": null,
+  "landing": "https://doi.org/10.1109/access.2025.3647563",
+  "cited_by": 9,
+  "queries": [
+   "\"server-side rendering\" performance"
+  ],
+  "abstract": "This paper presents an in-depth investigation and validation of performance optimization strategies for large-scale web-native applications built using the Next.js framework, with a focus on the integration of different architectural patterns, e.g., server-side rendering, incremental static regeneration, edge middleware, lazy loading, and an innovative AI-based predictive prefetching mechanism. The goal of this study is to identify the most effective optimization approaches and quantitatively assess their impact on key Core Web Vitals metrics, which are critical for ensuring a high-quality user experience. Experimental results demonstrate significant improvements in various metrics, e.g., time to first byte (TTFB), largest contentful paint (LCP), first input delay (FID), and cumulative layout shift (CLS). Specifically, the TTFB was reduced by 38%, the LCP was improved by 27%, the FID was brought below 70 ms, and the CLS was stabilized at 0.06. These results confirm the effectiveness of a comprehensive optimization strategy, which enhances the technical performance and significantly improves the interactivity and visual stability of the applications. Particularly noteworthy is the role of the AI-driven predictive prefetching agent, which creates the perception of instant navigation, and the use of edge middleware, which improves the overall system resilience and accelerates content personalization. The findings of this study highlight the importance of a holistic optimization strategy in achieving competitive advantages in the modern web environment.",
+  "pre_idx": 20
+ },
+ {
+  "id": "https://openalex.org/W7162683033",
+  "doi": "https://doi.org/10.56726/irjmets98028",
+  "title": "Impact of Rendering Techniques on Web Performance Metrics: An Empirical Study of SSR, SSG, and ISR",
+  "year": 2026,
+  "type": "article",
+  "venue": "International Research Journal of Modernization in Engineering Technology and Science",
+  "is_oa": true,
+  "pdf": "https://doi.org/10.56726/irjmets98028",
+  "landing": "https://doi.org/10.56726/irjmets98028",
+  "cited_by": 0,
+  "queries": [
+   "\"server-side rendering\" performance",
+   "\"server side rendering\" \"client side rendering\"",
+   "Next.js performance evaluation",
+   "React rendering performance comparison"
+  ],
+  "abstract": "Modern web applications demand high performance, fast loading speeds, and enhanced user experience. Rendering techniques such as Server-Side Rendering (SSR), Static Site Generation (SSG), and Incremental Static Regeneration (ISR) have emerged as powerful approaches to optimize web performance. However, each technique behaves differently under varying conditions such as traffic load, data freshness, and network latency. In this paper, we analyze the impact of these rendering techniques on key web performance metrics. Instead of relying on production systems, we simulate different web environments using frameworks like Next.js and analyze performance using tools such as Lighthouse and Web Vitals. Various scenarios are tested including dynamic content updates, caching strategies, and high-traffic conditions. Metrics such as First Contentful Paint (FCP), Largest Contentful Paint (LCP), Time to Interactive (TTI), and Total Blocking Time (TBT) are evaluated. The results demonstrate that no single rendering technique is optimal for all use cases. SSR performs well for dynamic content, SSG offers excellent speed for static pages, while ISR provides a balanced approach between performance and freshness. This study helps developers choose the appropriate rendering strategy based on application requirements.",
+  "pre_idx": 25
+ },
+ {
+  "id": "https://openalex.org/W4415341621",
+  "doi": "https://doi.org/10.26740/jeisbi.v6i1.64283",
+  "title": "Rendering Performance Analysis of Astro JS, Next JS, Nuxt JS, and SvelteKit Frameworks Using Google Lighthouse, PageSpeed Insight, and JMeter",
+  "year": 2025,
+  "type": "article",
+  "venue": "Journal of Emerging Information System and Business Intelligence (JEISBI)",
+  "is_oa": true,
+  "pdf": "https://ejournal.unesa.ac.id/index.php/JEISBI/article/download/64283/49659",
+  "landing": "https://doi.org/10.26740/jeisbi.v6i1.64283",
+  "cited_by": 9,
+  "queries": [
+   "\"server-side rendering\" performance",
+   "\"server side rendering\" \"client side rendering\""
+  ],
+  "abstract": "The development and popularity of modern technology encourage innovation in developing web applications to increase loading speed and retain users. This research analyzes the performance of websites that use Astro JS, Next JS, Nuxt JS, and SvelteKit frameworks using the SSR (Server Side Rendering) technique. The advantage of the SSR technique is that it can improve website performance, SEO (Search Engine Optimization) optimization, and user experience. The tools used in this research are Google Lighthouse, PageSpeed Insight, and JMeter. The metrics measured in Google Lighthouse and PageSpeed Insight testing are FCP (First Contentful Paint), TBT (Total Blocking Time), SI (Speed Index), LCP (Large Contentful Paint), and CLS (Cumulative Layout Shift). While JMeter testing, the metrics measured are Response Time (Min, Max, Average), Error Rate, and Throughput. The development method used is the XP (Extreme Programming) method. The results of this study show Astro JS has superior performance in most Web Vitals metrics, followed by Next JS which shows superiority in several metrics. Nuxt JS and SvelteKit each only excelled in one Web Vitals metric. In stability and reliability of the system testing using JMeter, Nuxt JS showed the best performance by excelling in the response time, error rate, and throughput metrics. SvelteKit also performed well with dominance in several stability metrics, while Astro JS and Next JS only excelled in a small number of them. This research was conducted to provide insight for developers in choosing the right framework based on their needs.",
+  "pre_idx": 31
+ },
+ {
+  "id": "https://openalex.org/W7143518485",
+  "doi": "https://doi.org/10.35784/jcsi.7726",
+  "title": "Comparative analysis of Next.js and Astro frameworks",
+  "year": 2026,
+  "type": "article",
+  "venue": "Journal of Computer Sciences Institute",
+  "is_oa": true,
+  "pdf": "https://ph.pollub.pl/index.php/jcsi/article/download/7726/5360",
+  "landing": "https://doi.org/10.35784/jcsi.7726",
+  "cited_by": 1,
+  "queries": [
+   "\"server-side rendering\" performance",
+   "\"client-side rendering\" performance",
+   "\"server side rendering\" \"client side rendering\"",
+   "Next.js performance evaluation"
+  ],
+  "abstract": "This article presents an analysis of differences in web performance metrics reported by Lighthouse between applications built with Astro and Next.js meta-frameworks, using three rendering strategies: Static Site Generation (SSG), Server-side Rendering (SSR) and Client-side Rendering (CSR). Analysis of the tests showed that the Astro framework performed better on the Total Blocking Time, while Next.js had an advantage on the Largest Contentful Paint. Although there were small differences in the Speed Index, they were noticeable - in favor of Next.js and the SSG rendering strategy in general. The results suggest that there is no single optimal solution for every case. The choice of framework and rendering strategy should be tailored to specific project needs and performance priorities.",
+  "pre_idx": 34
+ },
+ {
+  "id": "https://openalex.org/W7241940207",
+  "doi": "https://doi.org/10.14569/ijacsa.2026.0171118",
+  "title": "An Evidence-Based Decision Framework for Selecting Angular SPA and Next.js SSR",
+  "year": 2026,
+  "type": "article",
+  "venue": "International Journal of Advanced Computer Science and Applications",
+  "is_oa": true,
+  "pdf": null,
+  "landing": "https://doi.org/10.14569/ijacsa.2026.0171118",
+  "cited_by": 0,
+  "queries": [
+   "\"server-side rendering\" performance",
+   "\"server side rendering\" \"client side rendering\"",
+   "Next.js performance evaluation"
+  ],
+  "abstract": "Selecting a frontend implementation requires the joint consideration of initial-load performance, concurrent-load behavior, and server resources. This study proposes an evidence-based decision framework grounded in an experimental comparison of Angular as a Single Page Application (SPA) and Next.js with Server-Side Rendering (SSR). Both implementations were evaluated using a sales management system comprising three features, a shared Spring Boot backend, and an identical MySQL snapshot. The campaign comprised 210 runs: 30 Lighthouse audits, 150 k6 tests, and 30 resource measurements with psutil, with five repetitions per condition and loads ranging from 1 to 50 virtual users. Next.js SSR achieved lower First Contentful Paint (FCP) and Largest Contentful Paint (LCP) across the three features, whereas Angular SPA achieved lower Total Blocking Time (TBT). Angular SPA also recorded lower mean central processing unit (CPU) and random-access memory (RAM) utilization for the frontend server. Mean RAM usage across functions was 73.55 megabytes for SPA and 165.96 megabytes for SSR. Under the highest-concurrency conditions, SPA exhibited lower error rates and more successful transactions per second, with differences depending on feature and load. The framework organizes these findings through priorities, constraints, and ordinal rules to produce traceable recommendations. The results describe complementary advantages of the evaluated implementations; applying them to other deployments requires new measurements and external validation of the framework.",
+  "pre_idx": 56
+ },
+ {
+  "id": "https://openalex.org/W4387219513",
+  "doi": "https://doi.org/10.35784/jcsi.3672",
+  "title": "Performance optimization of web applications using Qwik",
+  "year": 2023,
+  "type": "article",
+  "venue": "Journal of Computer Sciences Institute",
+  "is_oa": true,
+  "pdf": "https://ph.pollub.pl/index.php/jcsi/article/download/3672/4165",
+  "landing": "http://dx.doi.org/10.35784/jcsi.3672",
+  "cited_by": 5,
+  "queries": [
+   "\"server-side rendering\" performance",
+   "\"client-side rendering\" performance",
+   "\"server side rendering\" \"client side rendering\"",
+   "React rendering performance comparison"
+  ],
+  "abstract": "This article analyzes the performance of three frameworks - React.js, Next.js and Qwik - that offer different methods of rendering application views. The purpose of the study was to show whether the new Qwik framework allows for better application load times compared to the other frameworks. The study was conducted using 3 applications representing the same research content, referring to cases occurring in production environments. In order to assess the performance, the Google Lighthouse tool was used, thanks to which it was proved that it is impossible to unequivocally say that Qwik allows for better optimization of the application compared to other frameworks.",
+  "pre_idx": 62
+ },
+ {
+  "id": "https://openalex.org/W7223287746",
+  "doi": "https://doi.org/10.63158/journalisi.v8i5.1757",
+  "title": "Laboratory Web Performance Benchmarking of React.js, SvelteKit, and Nuxt.js SPA/MPA Implementations on an Academic Conference Website",
+  "year": 2026,
+  "type": "article",
+  "venue": "Journal of Information Systems and Informatics",
+  "is_oa": true,
+  "pdf": "https://journal-isi.org/index.php/isi/article/download/1757/1029",
+  "landing": "https://doi.org/10.63158/journalisi.v8i5.1757",
+  "cited_by": 0,
+  "queries": [
+   "\"server-side rendering\" performance",
+   "\"server side rendering\" \"client side rendering\""
+  ],
+  "abstract": "Framework and architecture choices can determine whether academic conference systems remain discoverable, responsive, and accessible for bandwidth-diverse users. This study identifies the framework-architecture combination best suited for comparable deployments. It benchmarks laboratory Core Web Vitals-aligned metrics across six implementations of React.js, SvelteKit, and Nuxt.js, deployed as Single- and Multi-Page Application (SPA/MPA) variants reconstructed from the ICONBIT UNESA conference website. Because Interaction to Next Paint (INP) requires field data unavailable on these low-traffic subdomains, Total Blocking Time (TBT) was adopted as a laboratory proxy for interactivity. Lighthouse, PageSpeed Insights, and JMeter measurements were analyzed using Kruskal-Wallis and Dunn-Bonferroni tests, showing significant differences across all five metrics (p < 0.001). SvelteKit achieved the lowest Largest Contentful Paint (LCP) (mean 1.606\u20131.617 s) with zero TBT for its SSR-MPA variant, but SSR-based MPA deployments showed mobile cold-start penalties (mean LCP 17\u201318 s), while Nuxt SPA showed weak Slow 4G interactivity (TBT 554 ms). SvelteKit SSR-MPA is recommended only when this risk is mitigated through pre-warming or provisioned compute, with SvelteKit SPA as the safer static alternative otherwise. Findings are bounded by the single reconstructed website and Netlify free-tier environment evaluated.",
+  "pre_idx": 66
+ },
+ {
+  "id": "https://openalex.org/W7155647473",
+  "doi": "https://doi.org/10.70729/se26419221648",
+  "title": "Beyond Flexibility: Evaluating Performance, SEO, and Architectural Trade-Offs in React and Next.js E-commerce Applications",
+  "year": 2026,
+  "type": "article",
+  "venue": "International Journal of Scientific Engineering and Research",
+  "is_oa": true,
+  "pdf": "https://www.ijser.in/archives/v14i4/SE26419221648.pdf",
+  "landing": "https://doi.org/10.70729/se26419221648",
+  "cited_by": 0,
+  "queries": [
+   "\"server-side rendering\" performance",
+   "\"client-side rendering\" performance",
+   "\"server side rendering\" \"client side rendering\"",
+   "Next.js performance evaluation",
+   "React rendering performance comparison"
+  ],
+  "abstract": "The choice of architecture for web application development greatly affects the performance, scalability, and maintenance of contemporary online shopping platforms. The paper provides comparative research of two types of web application architectures: a client-side application created with React and a full-stack solution developed with Next.js, based on the same e-commerce application. Web application performance is measured using such web metrics as LCP (Largest Contentful Paint), FCP (First Contentful Paint), and TTFB (Time to First Byte), as well as scalability, developer experience, and SEO-friendliness. As shown by the research, although React and Next.js have similar performance under warm conditions, React is inferior in its cold performance and does not allow for search engine optimization at all.",
+  "pre_idx": 67
+ },
+ {
+  "id": "https://openalex.org/W4390515645",
+  "doi": "https://doi.org/10.24843/jlk.2023.v12.i02.p20",
+  "title": "Load Time Optimization on React Website using Incremental Static Regeneration with NextJS",
+  "year": 2023,
+  "type": "article",
+  "venue": "JELIKU (Jurnal Elektronik Ilmu Komputer Udayana)",
+  "is_oa": true,
+  "pdf": "https://ojs.unud.ac.id/index.php/JLK/article/download/92708/48482",
+  "landing": "https://doi.org/10.24843/jlk.2023.v12.i02.p20",
+  "cited_by": 0,
+  "queries": [
+   "\"server-side rendering\" performance",
+   "\"server side rendering\" \"client side rendering\""
+  ],
+  "abstract": "There\u2019s a lot of tools that can be used to build or develop a website. Starting from basic HTML CSS and JavaScript to the use of UI Framework such as React, Angular, Vue JS or Svelte But, the use of UI Framework doesn\u2019t come with no cons. UI Framework like React, use virtual DOM, instead of modifying the DOM directly, so when the first time application load, the framework needs to load library to modify the virtual DOM, before the page can load. This can leads to slow first loading time. This paper research performance improvement when using ISR ( Incremental Static Regeneration ) in NextJS",
+  "pre_idx": 76
+ },
+ {
+  "id": "https://openalex.org/W7225614086",
+  "doi": "https://doi.org/10.1002/spe.70126",
+  "title": "Limited Timing Benefit From Contextual Rendering Selection Beyond Strong Fixed Baselines: A Controlled Browser Study",
+  "year": 2026,
+  "type": "article",
+  "venue": "Software Practice and Experience",
+  "is_oa": false,
+  "pdf": null,
+  "landing": null,
+  "cited_by": 0,
+  "queries": [
+   "\"server-side rendering\" performance",
+   "\"client-side rendering\" performance",
+   "\"server side rendering\" \"client side rendering\""
+  ],
+  "abstract": "Introduction Contextual rendering selection is useful only if it improves on strong fixed baselines. We evaluate a context lookup table and ridge predictor as simple full\u2010information policies, compared with per\u2010application fixed, engineering\u2010rule, always\u2010SSR, and always\u2010CSR baselines. Reinforcement learning is a motivating reference class rather than the method: the page\u2010level rendering decision has complete matched\u2010action feedback and no demonstrated delayed consequence that requires sequential learning. Methods In controlled laboratory browser experiments, two Next.js workflows and an adapted Svelte application use synthetic read\u2010only workloads across CPU\u2010emulation and cache\u2010priming conditions. Eight training, four validation, and six variance sessions preceded a 12\u2010session macOS test with 864 action observations. A prospective transport study applied the frozen policies to 12 hosted Linux allocations with 864 further observations. Results The context table averaged 87.978 ms versus 88.218 ms for the training\u2010selected fixed policy, a paired difference of \u22120.239 ms with a conditional 95% whole\u2010session bootstrap interval of [\u22120.399, \u22120.092] ms, corresponding to 0.271%. Two action changes among 12 conditions explained the gain. The cloud difference was \u22120.302 ms (0.156%), favoring the table in eight allocations and the fixed policy in four. A matched scan/indexed\u2010query control reduced median foreground query CPU from 43.47 to 0.61 ms, showing that backend implementation can dominate the apparent rendering opportunity. Conclusion For these laboratory, page\u2010level, synthetic workloads, contextual selection added little beyond a strong fixed policy, favoring correction of backend costs before deployment of a learning\u2010based selector.",
+  "pre_idx": 77
+ },
+ {
+  "id": "https://openalex.org/W7172531037",
+  "doi": "https://doi.org/10.32520/stmsi.v15i7.6500",
+  "title": "Performance Analysis of Client-Side Rendering in a Hybrid LMS using Core Web Vitals Under Diverse Network Conditions",
+  "year": 2026,
+  "type": "article",
+  "venue": "SISTEMASI",
+  "is_oa": true,
+  "pdf": "https://sistemasi.ftik.unisi.ac.id/index.php/stmsi/article/download/6500/1318",
+  "landing": "https://doi.org/10.32520/stmsi.v15i7.6500",
+  "cited_by": 0,
+  "queries": [
+   "\"client-side rendering\" performance",
+   "\"server side rendering\" \"client side rendering\""
+  ],
+  "abstract": "The implementation of a Hybrid Learning Management System (Hybrid LMS), which integrates structured learning and self-directed learning within a single platform, presents challenges in website performance, particularly in the implementation of Client-Side Rendering (CSR). This study aims to analyze the performance of Client-Side Rendering in a Hybrid LMS website using Core Web Vitals under diverse network conditions. A quantitative descriptive approach was employed, with laboratory-based testing conducted using Google Lighthouse. Performance evaluations were carried out three times under each network condition\u2014morning, afternoon, and evening\u2014and the results were compared using the average values of each performance metric. The primary contribution of this study is the provision of empirical evidence regarding the performance stability of Client-Side Rendering in a Hybrid LMS under varying network conditions. The findings indicate that the Hybrid LMS website maintains relatively stable performance across different network environments. The best Largest Contentful Paint (LCP) value was 1.2 seconds, the best Cumulative Layout Shift (CLS) value was 0, and the best Total Blocking Time (TBT) was 500 ms. Furthermore, Lighthouse audits consistently reported Accessibility, Best Practices, and SEO scores of 89, 100, and 92, respectively, across all testing locations. Although certain network conditions resulted in increased Total Blocking Time (TBT) and Speed Index values, the overall results demonstrate that the Hybrid LMS website provides a sufficiently optimized user experience to effectively support digital learning activities.",
+  "pre_idx": 80
+ },
+ {
+  "id": "https://openalex.org/W4413175958",
+  "doi": "https://doi.org/10.3390/software4030020",
+  "title": "Enabling Progressive Server-Side Rendering for Traditional Web Template Engines with Java Virtual Threads",
+  "year": 2025,
+  "type": "article",
+  "venue": "Software",
+  "is_oa": true,
+  "pdf": "https://www.mdpi.com/2674-113X/4/3/20/pdf",
+  "landing": "https://doi.org/10.3390/software4030020",
+  "cited_by": 1,
+  "queries": [
+   "\"client-side rendering\" performance",
+   "\"server side rendering\" \"client side rendering\""
+  ],
+  "abstract": "Modern web applications increasingly demand rendering techniques that optimize performance, responsiveness, and scalability. Progressive Server-Side Rendering (PSSR) bridges the gap between Server-Side Rendering and Client-Side Rendering by progressively streaming HTML content, improving perceived load times. Still, traditional HTML template engines often rely on blocking interfaces that hinder their use in asynchronous, non-blocking contexts required for PSSR. This paper analyzes how Java virtual threads, introduced in Java 21, enable non-blocking execution of blocking I/O operations, allowing the reuse of traditional template engines for PSSR without complex asynchronous programming models. We benchmark multiple engines across Spring WebFlux, Spring MVC, and Quarkus using reactive, suspendable, and virtual thread-based approaches. Results show that virtual threads allow blocking engines to scale comparably to those designed for non-blocking I/O, achieving high throughput and responsiveness under load. This demonstrates that virtual threads provide a compelling path to simplify the implementation of PSSR with familiar HTML templates, significantly lowering the barrier to entry while maintaining performance.",
+  "pre_idx": 100
+ },
+ {
+  "id": "https://openalex.org/W7124947838",
+  "doi": "https://doi.org/10.5120/ijca2026926162",
+  "title": "Comparative Performance Analysis of JAMstack and Monolithic Web Architectures",
+  "year": 2026,
+  "type": "article",
+  "venue": "International Journal of Computer Applications",
+  "is_oa": true,
+  "pdf": "https://doi.org/10.5120/ijca2026926162",
+  "landing": "https://doi.org/10.5120/ijca2026926162",
+  "cited_by": 0,
+  "queries": [
+   "\"client-side rendering\" performance"
+  ],
+  "abstract": "User experience and engagement are the most important factors in web development, as they greatly influence the speed and reliability of a website. In recent times, with the emergence of full-stack development, JAMstack architecture has gained importance. That said, it does not mean that monolithic architecture is less useful and should fail to be used at all. Both quantitative and qualitative analysis of the client-side performance of two web architectures, monolithic and JAMstack, help bridge the research gap in existing studies by providing A clear, data-driven comparison of their efficiency in handling dynamic content across varying volumes. It shows how performance metrics such as Time to Interactive (TTI), Time to First Byte (TTFB), and memory consumption are sensitive based on architectural characteristics. The monolithic architecture often suffers from slow initial load times, as it is heavily dependent on server-side processing, regardless of the data amount.JAMstack provides a swift supply of static assets using a CDN, where the performance of this architecture mainly depends on the amount of dynamic data being fetched and rendered from the client side.JAMstack is mostly used when we need to reuse the backend code in multiple frontend apps. It also investigates how the memory usage of each architecture differs across browser engines. More importantly, such information is capable of helping organizations make better decisions about their web infrastructure that suit their specific project objectives.",
+  "pre_idx": 108
+ },
+ {
+  "id": "https://openalex.org/W7134088360",
+  "doi": "https://doi.org/10.4236/ojapps.2026.163046",
+  "title": "Comparative Study of React, Astro and Eleventy Technologies in Developing a Lottery Statistical Analysis Application",
+  "year": 2026,
+  "type": "article",
+  "venue": "Open Journal of Applied Sciences",
+  "is_oa": true,
+  "pdf": "https://www.scirp.org/pdf/ojapps_2313690.pdf",
+  "landing": "https://doi.org/10.4236/ojapps.2026.163046",
+  "cited_by": 0,
+  "queries": [
+   "\"server side rendering\" \"client side rendering\"",
+   "React rendering performance comparison"
+  ],
+  "abstract": "This paper compares React, Astro and Eleventy technologies by developing a web application for analyzing Loto 6/49 and Joker draws. The application includes displaying results, statistics and numerical frequencies. The study evaluates the performance, SEO optimization, ease of development and scalability of each framework. The results show that Astro offers an optimal balance between performance and flexibility, React stands out for its interactivity, and Eleventy for its simplicity and speed. The conclusions emphasize the importance of choosing the technology according to the specific requirements of the application.",
+  "pre_idx": 116
+ },
+ {
+  "id": "https://openalex.org/W4413902758",
+  "doi": "https://doi.org/10.62225/2583049x.2025.5.4.4839",
+  "title": "Using Redis for Caching Optimization in High-Traffic Web Applications",
+  "year": 2025,
+  "type": "article",
+  "venue": "International Journal of Advanced Multidisciplinary Research and Studies",
+  "is_oa": true,
+  "pdf": "https://www.multiresearchjournal.com/admin/uploads/archives/archive-1756792951.pdf",
+  "landing": "https://doi.org/10.62225/2583049x.2025.5.4.4839",
+  "cited_by": 18,
+  "queries": [
+   "Redis cache web application response time",
+   "web application caching performance evaluation",
+   "browser cache web performance measurement",
+   "database query caching web API latency"
+  ],
+  "abstract": "The relevance of this study lies in the growing demand for high-load web applications, especially in e-commerce, social media, and streaming platforms, where performance, stability, and scalability are crucial. As user loads increase, traditional relational database encounter performance bottlenecks, highlighting the need for efficient caching solutions. Redis, a high-performance in-memory key-value store, is frequently used in such scenarios; however, the impact of different caching strategies on its performance remains understudied. The purpose of this article is to comprehensively evaluate the effectiveness of Redis as a caching tool for optimizing web application performance. The experimental design involved testing a web application backed by PostgreSQL under four conditions: no cache, Redis with cache-aside, Redis with write-through, and Redis Cluster. User loads of 1,000, 5,000, and 10,000 were simulated using Locust, and performance metrics were collected through Prometheus. Statistical analysis was performed using a t-test, and results were visualized with graphs and tables. The results show that Redis significantly decreases average response time (e.g., from 1146 ms to 323 ms in cache-aside mode), increases throughput (up to 226 requests/sec), and reduces the load on the main database. Cache-aside proved most effective for read-intensive workloads, while Redis Cluster offered better stability under high concurrency. The findings confirm Redis as a valuable component for high-load applications. Future research should explore Redis in distributed database settings, compare it to emerging tools like KeyDB, and examine its energy efficiency in cloud environments.",
+  "pre_idx": 171
+ },
+ {
+  "id": "https://openalex.org/W4411612084",
+  "doi": "https://doi.org/10.63282/3050-9246.ijetcsit-v4i2p104",
+  "title": "Redis Cache Optimization for Payment Gateways in the Cloud",
+  "year": 2023,
+  "type": "article",
+  "venue": "International Journal of Emerging Trends in Computer Science and Information Technology",
+  "is_oa": true,
+  "pdf": "https://ijetcsit.org/index.php/ijetcsit/article/download/95/73",
+  "landing": "https://doi.org/10.63282/3050-9246.ijetcsit-v4i2p104",
+  "cited_by": 3,
+  "queries": [
+   "Redis cache web application response time",
+   "web application caching performance evaluation",
+   "database query caching web API latency"
+  ],
+  "abstract": "The adoption of cloud payment gateway solutions causes the need for reliable, quicker, easy, and efficient solutions to effectively large volumes of transactions in real-time. The payment gateway is one of the important modules that exist in modern electronic commerce to facilitate secure and real-time transactions between merchants and customers. However, challenges related to performance remain high, especially bottlenecks concerning response times and high-latency queries. It is at this point that Redis cache optimization bears the most value, especially where the application is running in a cloud infrastructure where computing resources must be closely managed to provide the best performance and stability. The final real-time data structure store that can be favored for high throughput is Redis, which is an open-source in-memory data structure store. Here are the roles it plays in cloud-based payment gateways, such as caching of frequently used data, reducing database access, and payment validation procedures. By saving payment information and validation steps, Redis improves general response time, having less burdening the central database, and all the payment services can run completely, even at peak hours. Redis caching for such uses not only enhances system performance but also reduces response time, enhances user satisfaction, and increases the possibility of a successful transaction. This paper specifically discusses the design and different strategies for Redis cache optimization in payment gateways in cloud environments. Some of these techniques include partitioning, replication, and eviction policies on data which are important for increasing reliability and the rate of the payment systems in the cloud. For instance, it solves real-time consistencies, fault tolerance, scalability issues, and the problem with data persistence in systems that use in-memory data stores such as Redis. Using evaluative data and benchmarking, this work identifies the effects of Redis caching in terms of transaction processing and overall system utilization. In the microservices-based web applications involving multiple payment gateways, discussion extends to cloud deployment platforms like AWS, Google Cloud, and Microsoft Azure and how Amazon ElastiCache and Google Memorystore as native services employ Redis for payment processing. Cache-aside, write-through, and read-through caching use cases are explained, and parameters to fine-tune Redis for achieving a low memory footprint with high hit ratios are also suggested. Finally, this paper proposes a detailed evaluation of Redis cache optimization within cloud-based payment gates, including design patterns and procedures that are likely to yield high returns for the adoption of Redis cache as an important element in the development of payment gateways",
+  "pre_idx": 172
+ },
+ {
+  "id": "https://openalex.org/W7217144827",
+  "doi": null,
+  "title": "Resilient Caching and Data Access Patterns Using Redis and CloudFront CDN",
+  "year": 2026,
+  "type": "article",
+  "venue": "E-Journal of Science and Emerging Technologies (EJSET)",
+  "is_oa": true,
+  "pdf": "https://ejset.org/index.php/ejset/article/download/29/335",
+  "landing": "https://ejset.org/index.php/ejset/article/view/29",
+  "cited_by": 0,
+  "queries": [
+   "Redis cache web application response time",
+   "web application caching performance evaluation"
+  ],
+  "abstract": "Caching is a fundamental technique for optimizing the performance, scalability, and resilience of modern web applications. In the face of growing user expectations for real-time responsiveness, reducing the latency of data access has become crucial. This manuscript investigates the combined use of Redis, an in-memory data store, and Amazon CloudFront, a Content Delivery Network (CDN), to design resilient caching and data access patterns for modern cloud applications. Redis, known for its high-speed data retrieval capabilities, offers efficient handling of dynamic data, while CloudFront's global network of edge locations ensures faster delivery of static and dynamic content by caching it closer to end-users. The study delves into various caching strategies, including Time-to-Live (TTL) settings, cache invalidation, and hybrid caching approaches that balance in-memory and edge caching. It evaluates the potential of Redis and CloudFront when combined in a hybrid architecture to optimize the performance of both dynamic and static content delivery. Through practical implementation examples and rigorous performance benchmarks, this research demonstrates how the integration of Redis and CloudFront results in enhanced application performance, high availability, and fault tolerance, even under extreme traffic conditions. The manuscript also explores the challenges and trade-offs involved in maintaining cache consistency, particularly in high-availability setups, and how Redis' persistence and CloudFront\u2019s cache invalidation mechanisms can address these challenges. A significant part of the study is dedicated to real-world use cases, where Redis and CloudFront are employed in live systems to deliver optimized data access with minimal latency and maximum uptime. Moreover, the results of empirical tests, such as average response time, throughput, and cache hit rates, offer valuable insights into the practical benefits of hybrid caching for large-scale web applications. This paper serves as a guide for developers and engineers looking to implement resilient, scalable caching solutions in cloud-native environments. It provides not only theoretical knowledge but also practical insights into performance optimization using Redis and CloudFront. Ultimately, it contributes to the broader conversation on cloud application resilience by offering concrete evidence of how these two technologies can be leveraged to improve both performance and user experience in real-time data-driven applications.",
+  "pre_idx": 173
+ },
+ {
+  "id": "https://openalex.org/W4391906907",
+  "doi": "https://doi.org/10.11591/ijeecs.v33.i3.pp1667-1675",
+  "title": "Improving web-oriented information systems efficiency using Redis caching mechanisms",
+  "year": 2024,
+  "type": "article",
+  "venue": "Indonesian Journal of Electrical Engineering and Computer Science",
+  "is_oa": true,
+  "pdf": "https://ijeecs.iaescore.com/index.php/IJEECS/article/download/34991/18090",
+  "landing": "https://doi.org/10.11591/ijeecs.v33.i3.pp1667-1675",
+  "cited_by": 28,
+  "queries": [
+   "Redis cache web application response time",
+   "web application caching performance evaluation",
+   "browser cache web performance measurement",
+   "database query caching web API latency"
+  ],
+  "abstract": "The responsiveness of a web application with minimum latency time and maximum web pages loading speed is determined by its overall performance. When dealing with a large number of users and amount of data, the performance of web applications is significantly affected by ways of data processing, storage and access. This paper identifies the significance of data caching process to speed up access to relational database. The study examines approaches to improve the performance of web applications through the joint use of MySQL relational database management system (DBMS) and Redis NoSQL DBMS. The practical part of the study presents a description of a web application built based on Java and Spring Boot framework. The paper proposes the implementation of the caching strategies that take into account the principles of aspect-oriented programming. Made experiments on performance testing of the developed web application with and without caching are presented. The presented results of the study allowed us to conclude that it is possible to improve the performance of web applications by the optimal use of caching strategies when performing database queries.",
+  "pre_idx": 174
+ },
+ {
+  "id": "https://openalex.org/W7236769465",
+  "doi": "https://doi.org/10.5281/zenodo.24368285",
+  "title": "Impact of Caching on Spring Boot Application Performance",
+  "year": 2026,
+  "type": "article",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "is_oa": true,
+  "pdf": "https://zenodo.org/records/24368286/files/IMPACT_OF_CACHING_ON_SPRING_BOOT_APPLICATION_PERFORMANCE_Research.pdf",
+  "landing": "https://doi.org/10.5281/zenodo.24368285",
+  "cited_by": 0,
+  "queries": [
+   "Redis cache web application response time",
+   "web application caching performance evaluation",
+   "database query caching web API latency"
+  ],
+  "abstract": "Web applications often use caching to minimize repeated accesses to the database. This paper reports on a preliminary Evaluation of application-level caching of a Spring Boot REST application backed by MySQL and Redis as the application level cache store. cache layer. The manual mode was used to record response times using Postman with the following reported conditions: caching disabled,The following conditions were reported: caching disabled, caching enabled (with a cold cache), and enabled (with a warm cache). Five observations were provided for each of the following :condition. The 5 observations that were not cached were 4.10 seconds, 11 ms, 20 ms, 42ms and 9 ms. The cold-cache observations were 10.9 ms, 6.4 ms, 10 ms, 11 ms and 10 ms; the warm-cache observations were 16 ms, 18 ms, 13 ms, 153ms and 9 ms. The first observation is marked as a \\\\\\'caching-disabled\\\\\\' observation, which includes a substantial outlier and has a strong influence on the arithmetic mean. The Due to the high value of 153ms in the warm-cache observations, the medians are also reported. but means and results should be considered as tentative. All the measurements available do not confirm a This is a consistent improvement in response-time due to caching. Count of database queries, throughput with concurrent load, CPU No measurements of and claims for memory utilization are made. The study is done by small scale measurement. understands and recognizes the extra level of control needed for a more dependable assessment.",
+  "pre_idx": 177
+ },
+ {
+  "id": "https://openalex.org/W7220903236",
+  "doi": "https://doi.org/10.30998/string.v10i2.957",
+  "title": "Optimasi Performa API Aplikasi E-Commerce Menggunakan Redis Caching",
+  "year": 2025,
+  "type": "article",
+  "venue": "STRING (Satuan Tulisan Riset dan Inovasi Teknologi)",
+  "is_oa": true,
+  "pdf": "https://newjournal.lppmunindra.ac.id/index.php/string/article/download/957/134",
+  "landing": "https://doi.org/10.30998/string.v10i2.957",
+  "cited_by": 2,
+  "queries": [
+   "Redis cache web application response time"
+  ],
+  "abstract": "System performance is one of the important factors in the development of e-commerce applications that serve thousands of data requests every second. High intensity of user requests often leads to an overload of queries on the database, which has an impact on increased response times and decreased user experience. One of the effective solutions to overcome this problem is to implement a caching mechanism. This study aims to determine the effect of the use of Redis as a caching layer on improving the performance of Express.js-based APIs in e-commerce applications. The method used was a quantitative experiment with three test scenarios, namely API without Redis, API with Redis in cold cache condition, and API with Redis in warm cache condition. The test was carried out using the k6 load testing tool to simulate the user load of up to 100 virtual users, with the observed metrics including response time, throughput, and error rate. The test results showed that the implementation of Redis was able to reduce the average response time by up to 69% and increase throughput three times compared to the condition without Redis. The best performance is obtained in the warm cache condition, where Redis has stored data in memory and is able to provide a response with an average time of 32.68 ms. This study proves that Redis is an effective solution to optimize API performance in e-commerce systems with high and repetitive data access patterns.",
+  "pre_idx": 179
+ },
+ {
+  "id": "https://openalex.org/W7167638213",
+  "doi": "https://doi.org/10.35194/mji.v18i1.6441",
+  "title": "Mitigating WireGuard VPN Latency Overhead on Sequential ORM Queries Using Redis Caching",
+  "year": 2026,
+  "type": "article",
+  "venue": "Media Jurnal Informatika",
+  "is_oa": true,
+  "pdf": "https://jurnal.unsur.ac.id/index.php/mjinformatika/article/download/6441/4321",
+  "landing": "https://doi.org/10.35194/mji.v18i1.6441",
+  "cited_by": 0,
+  "queries": [
+   "Redis cache web application response time"
+  ],
+  "abstract": "The transition to distributed cloud architectures relies heavily on Virtual Private Networks (VPNs) like WireGuard for secure communication, and Object-Relational Mapping (ORM) frameworks for rapid application development. However, the sequential query generation (N+1 query problem) inherent in ORMs creates a severe latency bottleneck when traversing encrypted network tunnels. Objective: This study aims to quantitatively evaluate the performance degradation caused by WireGuard VPN latency on ORM-driven relational databases and measure the effectiveness of Redis in-memory caching as an architectural mitigation strategy. Methods: A quantitative experimental approach was conducted using a containerized multi-VM topology to isolate environment variables. We compared the execution latency of PostgreSQL and Redis under a local baseline scenario against a remote WireGuard VPN environment, utilizing mathematical modeling to analyze the bottleneck shift from disk I/O to network Round Trip Time (RTT). Results: Experimental results reveal that PostgreSQL latency spiked exponentially by 52,400% (from 0.04 ms to 21.00 ms) when forced through the VPN due to accumulated RTT. Conversely, implementing Redis caching bypassed the synchronous relational overhead, restricting the latency spike to 5,860% (13.13 ms) and yielding a 1.43x system speedup. In a simulated extreme N+1 scenario (500 sequential queries), Redis caching saved approximately 4 seconds of execution time. Conclusion: Shifting the computational load from relational disk to asynchronous memory is not merely an optional performance enhancement but an architectural necessity for ORM-based applications deployed over encrypted networks. Future research should explore AI-driven automated caching strategies to address dynamic workloads.",
+  "pre_idx": 180
+ },
+ {
+  "id": "https://openalex.org/W7172336504",
+  "doi": "https://doi.org/10.70917/ijcisim-2026-3877",
+  "title": "Scalable Caching with Amazon ElastiCache Redis Cluster Mode: A Quantitative Performance Study",
+  "year": 2026,
+  "type": "article",
+  "venue": "International Journal of Computer Information Systems and Industrial Management Applications",
+  "is_oa": true,
+  "pdf": "https://cspub-ijcisim.org/index.php/ijcisim/article/download/3877/3125",
+  "landing": "https://doi.org/10.70917/ijcisim-2026-3877",
+  "cited_by": 0,
+  "queries": [
+   "Redis cache web application response time"
+  ],
+  "abstract": "Enterprise applications increasingly depend on distributed caching to sustain sub-millisecond response times at scale. Amazon ElastiCache Redis, operating in cluster mode, provides horizontal partitioning across configurable shard topologies, enabling throughput and memory capacity to grow in proportion to demand. While many organizations have adopted cluster configurations, empirical guidance on topology selection, key distribution optimization, and the measurable performance impact of individual tuning techniques remains sparse. This paper addresses that gap through systematic benchmarking across multiple cluster topologies (3 to 90 shards), three Graviton-based instance families (m6g, r6g, r7g), three workload profiles, and five optimization techniques, augmented by client library analysis, memory optimization guidance, and production cost validation. Production case studies from financial services, e-commerce, and real-time analytics platforms validate laboratory findings. Results offer empirical guidance for cloud architects designing caching architectures that balance latency requirements, horizontal scalability objectives, and infrastructure cost efficiency.",
+  "pre_idx": 183
+ },
+ {
+  "id": "https://openalex.org/W7117353513",
+  "doi": "https://doi.org/10.5281/zenodo.18062712",
+  "title": "Comparative Study of Caching Strategies for Lookup Data in Web Applications",
+  "year": 2025,
+  "type": "article",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "is_oa": true,
+  "pdf": "https://zenodo.org/records/18062713/files/Comparative-Study-of-Caching-Strategies-for-Lookup-Data-in-Web-Applications.pdf",
+  "landing": "https://doi.org/10.5281/zenodo.18062712",
+  "cited_by": 0,
+  "queries": [
+   "Redis cache web application response time",
+   "web application caching performance evaluation",
+   "browser cache web performance measurement",
+   "database query caching web API latency"
+  ],
+  "abstract": "Abstract Static lookup data is a common type of data widely used in modern web applications. It is frequently accessed while changing infrequently. Despite its simplicity, inefficient handling of such data can introduce unnecessary database load, increased latency, and other performance issues. This paper presents a comparative study of different caching mechanisms for delivering static lookup data. Several approaches are evaluated, including a plain database no-cache approach, distributed caching using Redis, application-level in-memory caching, and browser-based caching using Cache-Control headers. The approaches are analyzed under cold, warm, and update scenarios to provide a comprehensive view of their behavior in realistic operating conditions. The study highlights practical trade-offs between the evaluated strategies based on experimental results and observed performance characteristics. Keywords web caching, lookup data, performance evaluation, distributed cache, in-memory cache, HTTP caching, latency optimization, web APIs",
+  "pre_idx": 185
+ },
+ {
+  "id": "https://openalex.org/W7220005552",
+  "doi": null,
+  "title": "Optimizing Backend Service Performance Through Multi-Level Caching and Database Query Optimization",
+  "year": 2022,
+  "type": "article",
+  "venue": "Journal of Computer Science and Software Applications",
+  "is_oa": true,
+  "pdf": null,
+  "landing": "https://www.mfacademia.org/index.php/jcssa/article/view/277",
+  "cited_by": 0,
+  "queries": [
+   "Redis cache web application response time",
+   "web application caching performance evaluation"
+  ],
+  "abstract": "As the number of concurrent users continues to increase, backend systems often experience performance degradation caused by frequent database access and inefficient query execution. This paper investigates the impact of multi-level caching and database optimization techniques on the performance of backend services. The proposed architecture combines Redis caching, SQL query optimization, connection pooling, and asynchronous request processing to reduce database workload and improve response efficiency. A prototype system was developed using Spring Boot, MySQL, and Redis, and evaluated under different workload conditions using Apache JMeter. The experiments were conducted with workloads ranging from 200 to 3,000 concurrent users. Before optimization, the average API response time reached 486 ms at 3,000 concurrent requests, while the throughput was approximately 1,280 requests per second (RPS). After applying the proposed optimization strategy, the average response time decreased to 214 ms, and the system throughput increased to 1,865 RPS, representing a 45.7% improvement. Database CPU utilization was reduced from 81% to 58%, while the cache hit rate remained above 93% during peak traffic. In addition, slow SQL statements were reduced by 61% after index optimization and query restructuring. The results demonstrate that combining multi-level caching with efficient database access strategies can significantly improve backend performance and maintain stable service quality under high-concurrency workloads. These findings provide practical guidance for designing scalable and reliable backend systems in modern web applications.",
+  "pre_idx": 186
+ },
+ {
+  "id": "https://openalex.org/W7123569494",
+  "doi": "https://doi.org/10.33395/sinkron.v10i1.15502",
+  "title": "Optimization of Web-Based Printing Order Management System Using Redis Database for Efficient Data Handling",
+  "year": 2026,
+  "type": "article",
+  "venue": "SinkrOn",
+  "is_oa": true,
+  "pdf": "https://jurnal.polgan.ac.id/index.php/sinkron/article/download/15502/3742",
+  "landing": "https://doi.org/10.33395/sinkron.v10i1.15502",
+  "cited_by": 1,
+  "queries": [
+   "Redis cache web application response time"
+  ],
+  "abstract": "The rapid advancement of information technology has encouraged small and medium-sized enterprises to shift from manual operational procedures to structured digital systems. However, many small printing businesses continue to face delays, data inconsistencies, and limited real-time monitoring due to conventional order management practices. These challenges highlight the need for a more responsive and efficient ordering system capable of improving transaction accuracy and service delivery speed. This study addresses the issue by developing a web-based ordering system using an iterative Agile Scrum approach, followed by a comprehensive performance evaluation through simulated concurrent user testing. The results show a substantial improvement in system responsiveness, with user data retrieval time decreasing from 11,228 ms to 2,148 ms (an 80.9% improvement) and order processing time reduced from 16,954 ms to 4,697 ms (a 72.3% improvement), resulting in an overall average efficiency gain of 76.6%. The integration of Redis caching significantly enhances system performance, stability, and load distribution, addressing the current gap in Redis implementation for small-scale printing environments. This study demonstrates that adopting a hybrid data-handling architecture can provide a scalable, reliable, and high-performance solution for digital ordering processes, enabling small enterprises to improve operational efficiency and customer satisfaction.",
+  "pre_idx": 189
+ },
+ {
+  "id": "https://openalex.org/W4414387180",
+  "doi": "https://doi.org/10.3390/fi17090429",
+  "title": "A Behavior-Aware Caching Architecture for Web Applications Using Static, Dynamic, and Burst Segmentation",
+  "year": 2025,
+  "type": "article",
+  "venue": "Future Internet",
+  "is_oa": true,
+  "pdf": "https://www.mdpi.com/1999-5903/17/9/429/pdf?version=1758359751",
+  "landing": "https://doi.org/10.3390/fi17090429",
+  "cited_by": 5,
+  "queries": [
+   "Redis cache web application response time",
+   "web application caching performance evaluation"
+  ],
+  "abstract": "This work proposes a behavior-aware caching architecture that improves cache hit rates by up to 10.8% over LRU and 36% over LFU in large-scale web applications, reducing redundant traffic and alleviating backend server load. The architecture partitions the cache into three sections\u2014static, dynamic, and burst\u2014according to query reuse patterns derived from user behavior. Static queries remain permanently stored, dynamic queries have time-bound validity, and burst queries are detected in real time using a statistical monitoring mechanism to prioritize sudden, high-demand requests. The proposed architecture was evaluated through simulation experiments using real-world query logs (a one-month trace of 1.5 billion queries from a commercial search engine) under multiple cache capacity configurations ranging from 1000 to 100,000 entries and in combination with the Least Recently Used (LRU) and Least Frequently Used (LFU) replacement policies. The results show that the proposed architecture consistently achieves higher performance than the baselines, with the largest relative gains in smaller cache configurations and applicability to distributed and hybrid caching environments without fundamental design changes. The integration of user-behavior modeling and burst-aware segmentation delivers a practical and reproducible framework that optimizes cache allocation policies in high-traffic and distributed environments.",
+  "pre_idx": 195
+ },
+ {
+  "id": "https://openalex.org/W7160819573",
+  "doi": "https://doi.org/10.47392/irjaeh.2026.0438",
+  "title": "Relix: A Comparative Latency Framework for REST and GRPC Using Redis Acceleration",
+  "year": 2026,
+  "type": "article",
+  "venue": "International Research Journal on Advanced Engineering Hub (IRJAEH)",
+  "is_oa": true,
+  "pdf": "https://irjaeh.com/index.php/journal/article/download/1718/1579",
+  "landing": "https://doi.org/10.47392/irjaeh.2026.0438",
+  "cited_by": 1,
+  "queries": [
+   "Redis cache web application response time"
+  ],
+  "abstract": "Microservice-based architectures require efficient communication mechanisms to ensure high performance and scalability. REST, which relies on HTTP/1.1 and JSON, is widely adopted due to its simplicity but suffers from larger payload sizes and higher latency. In contrast, gRPC utilizes HTTP/2 and Protocol Buffers, enabling faster communication through binary serialization and persistent connections. This research presents a comparative latency analysis of REST and gRPC microservices enhanced with Redis caching. Both systems were implemented using identical business logic and evaluated under two scenarios: without caching (cold requests) and with caching (warm requests). Key performance metrics such as latency and payload size were measured and visualized. The experimental results demonstrate that gRPC consistently outperforms REST in terms of latency, stability, and payload efficiency. Redis caching significantly improves performance in both approaches, with gRPC showing greater benefits due to its compact data representation. The study concludes that gRPC is more suitable for high-performance microservice communication, especially in latency-sensitive applications.",
+  "pre_idx": 196
+ },
+ {
+  "id": "https://openalex.org/W4416193875",
+  "doi": "https://doi.org/10.55041/ijsrem53922",
+  "title": "Improving E-commerce Web Performance through Lazy Loading and Client-Side Caching",
+  "year": 2025,
+  "type": "article",
+  "venue": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+  "is_oa": true,
+  "pdf": "https://ijsrem.com/download/improving-e-commerce-web-performance-through-lazy-loading-and-client-side-caching/?wpdmdl=60851&refresh=6915f721f33101763047201",
+  "landing": "https://doi.org/10.55041/ijsrem53922",
+  "cited_by": 1,
+  "queries": [
+   "Redis cache web application response time",
+   "web application caching performance evaluation"
+  ],
+  "abstract": "E-commerce websites often face performance issues due to heavy product images, repeated server requests, and inefficient resource management, leading to higher load times and poor user experience. This research presents a hybrid optimization technique that integrates lazy loading with client-side caching using the browser\u2019s Local Storage to improve overall web performance. The system is structured into four experimental routes\u2014Baseline, Caching Only, Lazy Loading Only, and Optimized (Lazy Loading + Caching)\u2014to evaluate their respective impacts on load time, network usage, and server dependency. Lazy loading minimizes initial data transfer by deferring non-critical assets, while Local Storage caching stores product data in JSON format for instant retrieval on repeat visits. Keywords\u2014 Local Storage, Lazy Loading, Caching, Web Optimization, React.js, Supabase, User Experience",
+  "pre_idx": 209
+ },
+ {
+  "id": "https://openalex.org/W4392793601",
+  "doi": "https://doi.org/10.62527/joiv.8.1.2143",
+  "title": "Application-Level Caching Approach Based on Enhanced Aging Factor and Pearson Correlation Coefficient",
+  "year": 2024,
+  "type": "article",
+  "venue": "JOIV International Journal on Informatics Visualization",
+  "is_oa": true,
+  "pdf": "https://joiv.org/index.php/joiv/article/download/2143/844",
+  "landing": "http://dx.doi.org/10.62527/joiv.8.1.2143",
+  "cited_by": 2,
+  "queries": [
+   "Redis cache web application response time",
+   "web application caching performance evaluation"
+  ],
+  "abstract": "Relational database management systems (RDBMS) have long served as the fundamental infrastructure for web applications. Relatively slow access speeds characterize an RDBMS because its data is stored on a disk. This RDBMS weakness can be overcome using an in-memory database (IMDB). Each query result can be stored in the IMDB to accelerate future access. However, due to the limited capacity of the server cache in the IMDB, an appropriate data priority assessment mechanism needs to be developed. This paper presents a similar cache framework that considers four data vectors, namely the data size, timestamp, aging factor, and controller access statistics for each web page, which serve as the foundation elements for determining the replacement policy whenever there is a change in the content of the server cache. The proposed similarCache employs the Pearson correlation coefficient to quantify the similarity levels among the cached data in the server cache. The lowest Pearson correlation coefficients cached data are the first to be evicted from the memory. The proposed similarCache was empirically evaluated based on simulations conducted on four IRcache datasets. The simulation outcomes revealed that the data access patterns, and the configuration of the allocated memory cache significantly influenced the hit ratio performance. In particular, the simulations on the SV dataset with the most minor memory space configuration exhibited a 2.33% and 1% superiority over the SIZE and FIFO algorithms, respectively. Future tasks include building a cache that can adapt to data access patterns by determining the standard deviation. The proposed similarCache should raise the Pearson coefficient for often available data to the same level as most accessed data in exceptional cases.",
+  "pre_idx": 214
+ },
+ {
+  "id": "https://openalex.org/W4411502895",
+  "doi": "https://doi.org/10.37745/ejcsit.2013/vol13n428392",
+  "title": "UI Performance Optimization: The Interplay of Caching and",
+  "year": 2025,
+  "type": "article",
+  "venue": "European Journal of Computer Science and Information Technology",
+  "is_oa": true,
+  "pdf": "https://eajournals.org/ejcsit/wp-content/uploads/sites/21/2025/06/UI-Performance-Optimization.pdf",
+  "landing": "https://doi.org/10.37745/ejcsit.2013/vol13n428392",
+  "cited_by": 0,
+  "queries": [
+   "Redis cache web application response time",
+   "browser cache web performance measurement",
+   "database query caching web API latency"
+  ],
+  "abstract": "User interface performance directly impacts digital product success in competitive markets, with responsiveness influencing engagement, retention, and conversion metrics. This article addresses critical challenges in delivering smooth experiences across variable network conditions through two complementary optimization strategies: caching and pagination. The discussion demonstrates how effective implementation of these techniques creates interfaces that feel consistently responsive despite technical constraints. Client-side caching establishes immediate content availability through browser storage mechanisms, while server-side caching architectures optimize initial page loads through multi-tiered approaches. Strategic pagination patterns balance data volume management with intuitive user experiences, demonstrating how cursor-based techniques enhance both performance and usability. Visual feedback mechanisms bridge the gap between actual and perceived performance through skeleton screens, optimistic updates, and offline-first designs. The article highlights the psychological dimensions of performance perception, establishing how thoughtful interface design can extend user patience thresholds and maintain engagement during inevitable processing delays. By integrating these strategies within a comprehensive framework, developers can create interfaces that maintain data integrity and usability while delivering the immediate responsiveness users expect. The increasing complexity of modern web applications requires this balanced approach to performance optimization, addressing both technical efficiency and user perception to create experiences that feel inherently responsive regardless of actual network conditions.",
+  "pre_idx": 229
+ },
+ {
+  "id": "https://openalex.org/W7130649934",
+  "doi": "https://doi.org/10.47392/irjaeh.2026.0110",
+  "title": "Enhancing Microservice Performance: A Hybrid Approach Using Caching and Batching Techniques",
+  "year": 2026,
+  "type": "article",
+  "venue": "International Research Journal on Advanced Engineering Hub (IRJAEH)",
+  "is_oa": true,
+  "pdf": "https://irjaeh.com/index.php/journal/article/download/1342/1238",
+  "landing": "https://doi.org/10.47392/irjaeh.2026.0110",
+  "cited_by": 2,
+  "queries": [
+   "Redis cache web application response time",
+   "database query caching web API latency"
+  ],
+  "abstract": "Nowadays, microservices play a major role in industries by enabling modular and scalable software design through inter-service communication. However, traditional communication methods\u2014typically involving JSON-based API calls\u2014can lead to high latency, increased network traffic, and redundant database queries. These inefficiencies become more prominent when services repeatedly request the same data or make multiple small API calls rather than batched requests. To address these issues, this paper explores two key optimization techniques: caching and batching, along with their combined effect. The objective is to analyze how these techniques individually and together improve performance in microservice-based systems. We conducted experiments under four scenarios: no optimization, caching only, batching only, and caching combined with batching. The implementation was carried out using Spring Boot, Redis for caching, and JPA for batch data access. The results demonstrate that caching alone reduces response time by up to 98.31%, batching alone by approximately 86.97%, and the hybrid approach of caching with batching offers consistent low latency with minimal database load. This confirms that a combined caching and batching strategy provides the most efficient and scalable solution for optimizing inter-service communication in microservices.",
+  "pre_idx": 234
+ },
+ {
+  "id": "https://openalex.org/W7225230743",
+  "doi": "https://doi.org/10.22214/ijraset.2026.85464",
+  "title": "Web Optimization techniques: Enhancing Website Load Performance through Combined Caching, Compression, CDN Routing, and Lazy-Loading Strategies",
+  "year": 2026,
+  "type": "article",
+  "venue": "International Journal for Research in Applied Science and Engineering Technology",
+  "is_oa": true,
+  "pdf": "https://doi.org/10.22214/ijraset.2026.85464",
+  "landing": "https://doi.org/10.22214/ijraset.2026.85464",
+  "cited_by": 0,
+  "queries": [
+   "Redis cache web application response time",
+   "browser cache web performance measurement"
+  ],
+  "abstract": "Website speed is one of the strongest predictors of user retention, conversion, and search visibility, yet a large share of production websites still take more than four seconds to become interactive on an average mobile connection. This paper investigates how caching, compression, content-delivery-network (CDN) routing, code minification, and lazy loading can be organized into a single adaptive pipeline rather than applied as isolated, one-off fixes. We propose the Adaptive Multi-Layer Web Optimization (AMWO) framework, which selects and sequences optimization modules according to the type of website and the composition of its assets, and evaluate it on forty publicly accessible websites spanning five categories: news, e-commerce, blogging, portfolio, and SaaS dashboards. Baseline and optimized versions were benchmarked with Google Lighthouse and WebPageTest under matched, throttled network conditions. The proposed framework lowered average page load time by roughly 46 percent and raised the mean Lighthouse performance score from 54 to 86, while Cumulative Layout Shift and Total Blocking Time both fell substantially across every category tested. These results indicate that layering optimization techniques according to page type, instead of applying a single generic technique uniformly, produces measurably better outcomes than the singletechnique approaches reported in most of the prior literature reviewed here.",
+  "pre_idx": 235
+ },
+ {
+  "id": "https://openalex.org/W4411237226",
+  "doi": "https://doi.org/10.70528/ijlrp.v6.i6.1585",
+  "title": "User Experience Optimization in SAP SuccessFactors Learning: A Caching-Driven Approach to Perceived Performance",
+  "year": 2025,
+  "type": "article",
+  "venue": "International Journal of Leading Research Publication.",
+  "is_oa": true,
+  "pdf": "https://www.ijlrp.com/papers/2025/6/1585.pdf",
+  "landing": "https://doi.org/10.70528/ijlrp.v6.i6.1585",
+  "cited_by": 3,
+  "queries": [
+   "Redis cache web application response time",
+   "database query caching web API latency"
+  ],
+  "abstract": "Enterprise learning applications like SAP SuccessFactors Learning demand not just functional correctness but exceptional user experience (UX), especially as learners expect fast, intuitive, and responsive interfaces. While backend performance has traditionally been the focus of optimization, this paper introduces a caching-driven approach to improve perceived performance from the user's perspective. The proposed strategy leverages a multi-layer caching architecture spanning CDN, web tier, application server, and database caching, integrated with lazy loading, fetch minimization, and behavior-aware content delivery. Key contributions include the use of semi-caching techniques to cache only medium- and long-lived data objects, such as catalog filters and static metadata, while excluding high-churn items like user progress or quiz responses. The paper explores CDN integration to offload static asset delivery, reducing load times globally. At the frontend, lazy loading ensures that only content visible above the fold is loaded initially, with remaining components fetched dynamically, significantly reducing initial payload and improving time-to-interaction. Backend APIs are enhanced through fetch size limitation, avoiding excessive data transfer and memory consumption. Content downloads, including SCORM and PDFs, are parallelized with controlled concurrency to prevent UI jank and network congestion.",
+  "pre_idx": 241
+ },
+ {
+  "id": "https://openalex.org/W2739832702",
+  "doi": null,
+  "title": "Hyperbolic caching: flexible caching for web applications",
+  "year": 2017,
+  "type": "article",
+  "venue": null,
+  "is_oa": true,
+  "pdf": "https://www.usenix.org/system/files/conference/atc17/atc17-blankstein.pdf",
+  "landing": "https://www.usenix.org/system/files/conference/atc17/atc17-blankstein.pdf",
+  "cited_by": 121,
+  "queries": [
+   "web application caching performance evaluation"
+  ],
+  "abstract": "Today's web applications rely heavily on caching to reduce latency and backend load, using services like Redis or Memcached that employ inflexible caching algorithms. But the needs of each application vary, and significant performance gains can be achieved with a tailored strategy, e.g., incorporating cost of fetching, expiration time, and so forth. Existing strategies are fundamentally limited, however, because they rely on data structures to maintain a total ordering of the cached items.\r\n\r\nInspired by Redis's use of random sampling for eviction (in lieu of a data structure) and recent theoretical justification for this approach, we design a new caching algorithm for web applications called hyperbolic caching. Unlike prior schemes, hyperbolic caching decays item priorities at variable rates and continuously reorders many items at once. By combining random sampling with lazy evaluation of the hyperbolic priority function, we gain complete flexibility in customizing the function. For example, we describe extensions that incorporate item cost, expiration time, and windowing. We also introduce the notion of a cost class in order to measure the costs and manipulate the priorities of all items belonging to a related group.\r\n\r\nWe design a hyperbolic caching variant for several production systems from leading cloud providers. We implement our scheme in Redis and the Django web framework. Using real and simulated traces, we show that hyperbolic caching reduces miss rates by \u223c10-20% over competitive baselines tailored to the application, and improves end-to-end throughput by \u223c5-10%.",
+  "pre_idx": 245
+ },
+ {
+  "id": "https://openalex.org/W7155690697",
+  "doi": "https://doi.org/10.59562/jessi.v7i1.2602",
+  "title": "Comparative Performance Analysis of Web Caching and Load Balancing in Web-Based E-Learning Platforms",
+  "year": 2026,
+  "type": "article",
+  "venue": "Journal of Embedded Systems Security and Intelligent Systems",
+  "is_oa": true,
+  "pdf": "https://journal.unm.ac.id/index.php/JESSI/article/download/11148/6992",
+  "landing": "https://doi.org/10.59562/jessi.v7i1.2602",
+  "cited_by": 0,
+  "queries": [
+   "web application caching performance evaluation",
+   "browser cache web performance measurement"
+  ],
+  "abstract": "Purpose \u2013 The increasing adoption of web-based E-learning platforms has introduced significant performance challenges under high user load, including elevated latency, degraded response time, and service downtime. While web caching and load balancing are commonly employed as mitigation strategies, empirical guidance on which technique better suits E-learning traffic characteristics remains limited. This study aims to provide a direct, controlled comparison between the two approaches.Design/methods/approach \u2013 An experimental methodology was employed using a Moodle-based E-learning platform deployed in a controlled virtualized environment. Web caching was implemented with Varnish Cache and load balancing with HAProxy, each deployed on separate virtual machines running Moodle as the E-learning platform. Apache JMeter was used to simulate concurrent workloads ranging from 50 to 250 users, measuring latency, throughput, server response time, and failure rate. Findings \u2013 The results show that web caching consistently outperformed load balancing across all metrics. At 250 concurrent users, web caching reduced latency by 9.9%, improved throughput by approximately 4.5 times, decreased server response time by 96.6%, and lowered failure rate by 80.2% compared to load balancing. These findings indicate that caching more effectively mitigates backend overload in E-learning systems dominated by repetitive content access. Research implications/limitations \u2013 The experiments were conducted in a virtualized environment and focused primarily on static and semi-static content. Hybrid architecture combining both techniques were not evaluated.Originality/value \u2013 This study provides a head-to-head empirical comparison between web caching and load balancing under identical conditions, offering practical architectural guidance for infrastructure planning in academic environments.",
+  "pre_idx": 261
+ },
+ {
+  "id": "https://openalex.org/W7161118440",
+  "doi": "https://doi.org/10.64388/irev9i11-1717631",
+  "title": "A Study of Predictive Caching Using Local Storage and Machine Learning in Web Applications",
+  "year": 2026,
+  "type": "article",
+  "venue": "Iconic Research and Engineering Journals",
+  "is_oa": true,
+  "pdf": "https://www.irejournals.com/formatedpaper/1717631.pdf",
+  "landing": "https://doi.org/10.64388/irev9i11-1717631",
+  "cited_by": 0,
+  "queries": [
+   "web application caching performance evaluation",
+   "browser cache web performance measurement"
+  ],
+  "abstract": "This study explores improving web performance using Machine Learning\u2013based predictive caching with localStorage. Traditional caching only stores previously visited content, which limits performance for first-time users. The proposed system predicts user behavior and preloads likely content in advance. The study compares no caching, traditional caching, and ML-based caching using metrics like LCP, FCP, and TTI. Results show significant improvements, with faster load times and higher cache efficiency using predictive caching. Overall, predictive caching provides a more efficient and responsive web experience than traditional methods.",
+  "pre_idx": 262
+ },
+ {
+  "id": "https://openalex.org/W4409517673",
+  "doi": "https://doi.org/10.51519/journalisi.v7i1.993",
+  "title": "Enhancing Web Performance for E-learning Platform using Content Delivery Network (CDN) and Varnish Cache",
+  "year": 2025,
+  "type": "article",
+  "venue": "Journal of Information Systems and Informatics",
+  "is_oa": true,
+  "pdf": "https://journal-isi.org/index.php/isi/article/download/993/533",
+  "landing": "https://doi.org/10.51519/journalisi.v7i1.993",
+  "cited_by": 10,
+  "queries": [
+   "web application caching performance evaluation",
+   "browser cache web performance measurement"
+  ],
+  "abstract": "Along with the development of technology, the web has become a very popular platform for providing information services and digital content, especially in education sector. The popularity of web services such as e-learning is directly proportional to the increasing number of users. The increase in the number of users is often a problem because it can lead to decreased web performance and potential downtime. To overcome this problem, this study proposes Content Delivery Network (CDN) and Varnish Cache as solutions. Web performance evaluation was carried out in a campus internal network using Apache JMeter with a load of 1,000 users. Based on the evaluation, there was a 175.5% increase in throughput, from 51.9 to 142.9 requests per second. In terms of response time, it improved by 54.3%, decreasing from 16,476 ms to 7,526 ms. Additionally, latency was reduced by 82.4%, from 3,555.8 ms to 624.8 ms. The error rate also decreased from 31.4% to 17.2%. These results indicate that CDN implementation can effectively improve web server performance and provide an optimal user experience, especially under high load conditions.",
+  "pre_idx": 273
+ },
+ {
+  "id": "https://openalex.org/W4396899753",
+  "doi": "https://doi.org/10.35444/ijana.2024.15602",
+  "title": "Improvement of Spatial Data Service\u2019s Performance with Access Control for Business System by using Web Caching",
+  "year": 2024,
+  "type": "article",
+  "venue": "International Journal of Advanced Networking and Applications",
+  "is_oa": true,
+  "pdf": "https://doi.org/10.35444/ijana.2024.15602",
+  "landing": "http://doi.org/10.35444/ijana.2024.15602",
+  "cited_by": 1,
+  "queries": [
+   "web application caching performance evaluation"
+  ],
+  "abstract": "The research on implementing the access control of the spatial data in the integrated architecture based on Web GIS and improving the rendering performance by using Web caching has been widely performed. Recently Web GIS has been widely applied in various fields of social life and the integrated service architecture based on Web GIS has been implemented to help solve the problems arising in practice. In this paper, we propose an integrated service architecture that realizes the integration of different thematic Web GIS by using single map server based on a service-oriented spatial data infrastructure(SDI). We extend the multi-granularity spatial-temporal data access control (MSTAC) model to propose an access control model of spatial data according to business systems. We also propose and implement a web caching model to enhance the performance of spatial data service. The experimental results show that our method can reduce the request-response time of spatial data service and preserve the rendering of map at a constant rate.",
+  "pre_idx": 283
+ },
+ {
+  "id": "https://openalex.org/W7213950014",
+  "doi": "https://doi.org/10.30574/wjaets.2026.20.3.0346",
+  "title": "STATE-AWARE PREFETCHING AND CACHE POLICIES FOR LATENCY-OPTIMIZED WEB EXPERIENCES",
+  "year": 2026,
+  "type": "article",
+  "venue": "World Journal of Advanced Engineering Technology and Sciences",
+  "is_oa": true,
+  "pdf": "https://wjaets.com/sites/default/files/fulltext_pdf/WJAETS-2026-0346.pdf",
+  "landing": "https://doi.org/10.30574/wjaets.2026.20.3.0346",
+  "cited_by": 0,
+  "queries": [
+   "browser cache web performance measurement"
+  ],
+  "abstract": "Modern web applications demand sustained low latency under workloads that shift across users, devices, sessions, and network conditions. Classical cache replacement policies such as Least Recently Used (LRU) and Least Frequently Used (LFU) treat every cached object identically and ignore the cost-of-miss heterogeneity that drives user-perceived latency in session-driven web workloads. This paper presents a state-aware prefetching and adaptive cache framework whose HybridScore eviction policy combines recency, frequency, latency-sensitivity, prediction confidence, bandwidth cost, and cache occupancy in a single decomposed scoring function, with a variable-order Markov predictor supplying the prediction term and a ghost-list mechanism adapting the per-signal weights online. The framework is evaluated against LRU, LFU, Adaptive Replacement Cache (ARC), and S3-FIFO across 350 trace-driven simulations spanning two workloads (175 per workload), seven cache sizes, and five random seeds. HybridScore achieves the lowest P95 and P99 latency in every cell of the experimental matrix, with non-overlapping 95% confidence intervals against the strongest baselines (ARC and LFU, both 132.3ms at 2MB). Hit-rate improvements are workload-dependent: HybridScore exceeds every baseline on the session workload and matches the strongest baselines on Zipf. Inspection of the adapted weights reveals which scoring signal was most under-weighted at initialization, an interpretability result that single-parameter self-tuning policies cannot produce.",
+  "pre_idx": 297
+ },
+ {
+  "id": "https://openalex.org/W7233587553",
+  "doi": "https://doi.org/10.5281/zenodo.24261119",
+  "title": "Cloudflare HTML Caching for WordPress: Fault Isolation, Safe Edge-Cache Boundaries and a Device-Specific Regression",
+  "year": 2026,
+  "type": "article",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "is_oa": true,
+  "pdf": "https://zenodo.org/records/24261120/files/SBW_Cloudflare_HTML_Caching_Fault_Isolation_Report_15_v1.0.0.pdf",
+  "landing": "https://doi.org/10.5281/zenodo.24261119",
+  "cited_by": 0,
+  "queries": [
+   "browser cache web performance measurement"
+  ],
+  "abstract": "This technical report documents a production WordPress performance investigation examining Cloudflare HTML edge caching, regional response latency, cache-safety boundaries and device-specific performance regressions. Sydney Business Web investigated inconsistent homepage response times for Australian visitors despite fast static assets and near-origin HTML delivery. Key findings: Initial Sydney homepage Time to First Byte (TTFB) ranged from 0.401 to 1.592 seconds. A narrowly scoped Cloudflare HTML caching rule reduced recorded Sydney TTFB to 0.091\u20130.143 seconds. GTmetrix Largest Contentful Paint (LCP) decreased from 1.3 seconds to 668 milliseconds, a reported improvement of approximately 48.6%. Cache-bypass tests confirmed that selected internal pages, query-string requests and simulated logged-in requests remained outside the pilot edge cache. A subsequent mobile performance regression was addressed using device-specific cache keys, with the reported mobile performance score recovering to 81. The report examines the distinction between CDN proximity and cached HTML delivery, the risks of indiscriminate caching, and the importance of validating desktop and mobile response variants. It includes the investigation methodology, observed HTTP behaviour, performance measurements, operational safeguards, reproducibility procedures and evidence limitations. The findings represent a documented first-party engineering case study, not an independently replicated benchmark or a guarantee of equivalent performance improvements on other websites. Author: Keith Rowley, Sydney Business WebTechnical Report: 15Version: 1.0.0Publication date: 16 November 2026",
+  "pre_idx": 302
+ },
+ {
+  "id": "https://openalex.org/W7155188976",
+  "doi": "https://doi.org/10.47760/ijcsmc.2026.v15i03.027",
+  "title": "Caching and Query Optimization for Reducing Page Load Times in Banking Portals",
+  "year": 2026,
+  "type": "article",
+  "venue": "International Journal of Computer Science and Mobile Computing",
+  "is_oa": true,
+  "pdf": "https://doi.org/10.47760/ijcsmc.2026.v15i03.027",
+  "landing": "https://doi.org/10.47760/ijcsmc.2026.v15i03.027",
+  "cited_by": 0,
+  "queries": [
+   "database query caching web API latency"
+  ],
+  "abstract": "Online banking portal usage has led to rapid adoption of online banking portals and as such, responsiveness of the system and page load time have become important determinants of user satisfaction and trust. Banking applications have very strict data consistency, security and regulatory compliance needs, making the direct application of traditional performance optimization methods hard. This paper explores the use of caching and optimization of database queries as a way of minimizing page load time in banking portals without interfering with the transactional integrity. Experimental evidence shows that a large amount of performance improvements such as up to 60%-page load time reduction, higher query execution efficiency and increased system throughputs have been achieved. The results prove that a well-thought hybrid solution using caching and query optimization can provide scalable, safe, and high-performance banking portal that can be deployed in the real financial scenario.",
+  "pre_idx": 364
+ },
+ {
+  "id": "https://openalex.org/W7203486174",
+  "doi": "https://doi.org/10.58344/locus.v5i8.6214",
+  "title": "LRU-Based Caching Optimization for REST API and GraphQL in a PBB-P2 Information System",
+  "year": 2026,
+  "type": "article",
+  "venue": "Jurnal Locus Penelitian dan Pengabdian",
+  "is_oa": true,
+  "pdf": "https://locus.rivierapublishing.id/index.php/jl/article/download/6214/2010",
+  "landing": "https://doi.org/10.58344/locus.v5i8.6214",
+  "cited_by": 0,
+  "queries": [
+   "database query caching web API latency"
+  ],
+  "abstract": "The increasing demand for fast and reliable access to taxpayer, tax object, billing, and payment information requires efficient data retrieval mechanisms in PBB-P2 information systems. Repeated database access for frequently requested data can increase server workload and prolong response times. Application-level caching can reduce redundant database operations; however, cache performance depends on the replacement policy applied when memory capacity is limited. This study aimed to evaluate the performance impact of Least Recently Used (LRU) caching compared with simple bounded caching and no-cache conditions in REST API- and GraphQL-based PBB-P2 information systems. A quantitative comparative experimental method was employed using a Node.js prototype connected to a MySQL/MariaDB database. The experiment evaluated three cache conditions (no cache, simple cache, and LRU cache) across four workload patterns: random, repeat, mixed, and pressure. Performance was assessed using response time, throughput, cache hit ratio, database query count, CPU utilization, and eviction accuracy. The results showed that LRU provided the most significant improvement under high cache eviction pressure conditions. In REST API testing, LRU reduced response time from 10.41 ms to 7.89 ms and decreased database queries by 74.66%. In GraphQL testing, LRU reduced response time from 19.58 ms to 17.03 ms and decreased database queries by 74.96%. However, LRU was not consistently superior, particularly when workloads had sufficient cache capacity or irregular access patterns. The study concludes that LRU caching is effective when temporal locality and cache pressure are present; however, its implementation should be guided by workload characteristics and system telemetry.",
+  "pre_idx": 365
+ }
+]
