@@ -41,3 +41,7 @@ For the 11 candidates first marked not retrievable, free copies were sought thro
 ## Retrieval of full texts (third attempt, 2026-12-05)
 
 A headed Chrome session, in which the author passed site checks, retrieved 10, 20, 100 and 195 (`search/fetch.mjs`; downloads were matched to papers by title before use). The author downloaded 172, 214 and 261 manually. A misdirected download saved under 186 was a different article and was discarded. Still not retrieved: 77 (paywalled) and 186 (no full-text link). Final counts: 50 of 52 full texts assessed, 32 included, 18 excluded.
+
+## Author audit (2026-12-05)
+
+After the second verification pass, the author checked every code in `coding/coding.csv` against its supporting quotation. No second independent coder was used, so inter-rater agreement is not available.
